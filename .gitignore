@@ -1,0 +1,7 @@
+# Generated simulation files
+/projects/*/results/*
+!/projects/*/results/.gitkeep
+
+# Windows metadata
+Thumbs.db
+Desktop.ini
