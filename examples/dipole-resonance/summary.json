@@ -1,0 +1,176 @@
+{
+  "sweep": {
+    "evaluations": 31,
+    "wall_s": 4.2844665000448,
+    "solver_s": 4.166390799451619,
+    "best": {
+      "case": "sweep\\17",
+      "length_ft": 68.0,
+      "segments": 41,
+      "mode": "compact",
+      "resistance_ohm": 63.2565,
+      "reactance_ohm": -3.16819,
+      "abs_reactance_ohm": 3.16819,
+      "solver_s": 0.13163590000476688,
+      "wall_s": 0.1345580000197515,
+      "report_bytes": 8930
+    },
+    "final_interval_ft": [
+      68.0,
+      68.5
+    ]
+  },
+  "sweep_strictly_increasing": true,
+  "sweep_linear_crossing_ft": 68.1351186866296,
+  "local_slope_ohm_per_ft": 23.44746,
+  "length_tolerance_ft": 0.001,
+  "golden41": {
+    "evaluations": 15,
+    "wall_s": 1.9951578000327572,
+    "solver_s": 1.938271099817939,
+    "best": {
+      "case": "golden41\\07",
+      "length_ft": 68.13525491562422,
+      "segments": 41,
+      "mode": "compact",
+      "resistance_ohm": 63.636,
+      "reactance_ohm": 0.00145187,
+      "abs_reactance_ohm": 0.00145187,
+      "solver_s": 0.13533979991916567,
+      "wall_s": 0.1390607999637723,
+      "report_bytes": 8930
+    },
+    "final_interval_ft": [
+      68.13488834690628,
+      68.13584803626902
+    ]
+  },
+  "bisection41": {
+    "evaluations": 9,
+    "wall_s": 1.1767239000182599,
+    "solver_s": 1.1447927999543026,
+    "best": {
+      "case": "bisection41\\08",
+      "length_ft": 68.134765625,
+      "segments": 41,
+      "mode": "compact",
+      "resistance_ohm": 63.6346,
+      "reactance_ohm": -0.0100831,
+      "abs_reactance_ohm": 0.0100831,
+      "solver_s": 0.12547470000572503,
+      "wall_s": 0.12933230004273355,
+      "report_bytes": 8930
+    },
+    "final_interval_ft": [
+      68.134765625,
+      68.1357421875
+    ]
+  },
+  "resonant41_rechecked81": {
+    "case": "resonant41_rechecked81",
+    "length_ft": 68.134765625,
+    "segments": 81,
+    "mode": "compact",
+    "resistance_ohm": 63.6575,
+    "reactance_ohm": 0.156479,
+    "abs_reactance_ohm": 0.156479,
+    "solver_s": 0.15202660008799285,
+    "wall_s": 0.15525319997686893,
+    "report_bytes": 13010
+  },
+  "material_reactance_threshold_ohm": 0.02344746,
+  "bisection81": {
+    "evaluations": 11,
+    "wall_s": 1.9579344000667334,
+    "solver_s": 1.7492457000771537,
+    "best": {
+      "case": "bisection81\\11",
+      "length_ft": 68.1279296875,
+      "segments": 81,
+      "mode": "compact",
+      "resistance_ohm": 63.638,
+      "reactance_ohm": -0.00374028,
+      "abs_reactance_ohm": 0.00374028,
+      "solver_s": 0.17330390005372465,
+      "wall_s": 0.17741110001225024,
+      "report_bytes": 13010
+    },
+    "final_interval_ft": [
+      68.1279296875,
+      68.12890625
+    ]
+  },
+  "resonant_length_shift_ft": -0.0068359375,
+  "output_benchmark": {
+    "full": {
+      "runs": 5,
+      "median_solver_s": 2.1225251000141725,
+      "report_bytes": 4010183
+    },
+    "xq": {
+      "runs": 5,
+      "median_solver_s": 0.13103859999682754,
+      "report_bytes": 13010
+    },
+    "compact": {
+      "runs": 5,
+      "median_solver_s": 0.127717399969697,
+      "report_bytes": 8930
+    }
+  },
+  "original_66ft_41": {
+    "case": "patterns\\original_66ft_41",
+    "length_ft": 66,
+    "segments": 41,
+    "mode": "full",
+    "resistance_ohm": 57.8923,
+    "reactance_ohm": -49.9235,
+    "abs_reactance_ohm": 49.9235,
+    "solver_s": 1.9731995000038296,
+    "wall_s": 1.9972764999838546,
+    "report_bytes": 4010183,
+    "peak_dbi": 7.9,
+    "peak_elevation_deg": 26.0,
+    "peak_phi_deg": 0.0,
+    "broadside_at_20deg_dbi": 7.43,
+    "endfire_at_20deg_dbi": -6.25,
+    "upward_space_wave_fraction": 0.7586371746170976
+  },
+  "resonant_41": {
+    "case": "patterns\\resonant_41",
+    "length_ft": 68.134765625,
+    "segments": 41,
+    "mode": "full",
+    "resistance_ohm": 63.6346,
+    "reactance_ohm": -0.0100831,
+    "abs_reactance_ohm": 0.0100831,
+    "solver_s": 2.4294083999702707,
+    "wall_s": 2.4523188000312075,
+    "report_bytes": 4010183,
+    "peak_dbi": 7.93,
+    "peak_elevation_deg": 26.0,
+    "peak_phi_deg": 0.0,
+    "broadside_at_20deg_dbi": 7.46,
+    "endfire_at_20deg_dbi": -6.35,
+    "upward_space_wave_fraction": 0.7586783661929511
+  },
+  "resonant_81": {
+    "case": "patterns\\resonant_81",
+    "length_ft": 68.1279296875,
+    "segments": 81,
+    "mode": "full",
+    "resistance_ohm": 63.638,
+    "reactance_ohm": -0.00374028,
+    "abs_reactance_ohm": 0.00374028,
+    "solver_s": 3.6897416999563575,
+    "wall_s": 3.712571099982597,
+    "report_bytes": 4018063,
+    "peak_dbi": 7.93,
+    "peak_elevation_deg": 26.0,
+    "peak_phi_deg": 0.0,
+    "broadside_at_20deg_dbi": 7.46,
+    "endfire_at_20deg_dbi": -6.35,
+    "upward_space_wave_fraction": 0.7587841248222251
+  },
+  "max_absolute_pattern_change_above_minus40_dbi": 0.120000000000001
+}

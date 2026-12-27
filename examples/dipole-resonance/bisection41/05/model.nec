@@ -1,0 +1,11 @@
+CM 68.1406 ft center-fed PEC dipole at 75 ft
+CM SI geometry: x east, y north, z up
+CE
+GW 1 41 0 -10.384631 22.860000 0 10.384631 22.860000 0.001000
+GE 1
+GN 2 0 0 0 13 0.005
+EX 0 1 21 0 1 0
+FR 0 1 0 0 7.05 0
+PT -1
+XQ
+EN
