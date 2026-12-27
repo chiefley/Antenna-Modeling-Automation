@@ -1,0 +1,1670 @@
+{
+  "baselines": {
+    "41": {
+      "single": {
+        "case": "baseline_selective/41_single",
+        "segments": 41,
+        "configuration": "single",
+        "reactance_ohm": null,
+        "mirror": false,
+        "gap_m": null,
+        "r_ohm": 63.6155,
+        "x_ohm": -0.168649,
+        "driven_real_a": 0.0157193,
+        "driven_imag_a": 4.16729e-05,
+        "parasitic_real_a": null,
+        "parasitic_imag_a": null,
+        "ratio_magnitude": null,
+        "ratio_phase_deg": null,
+        "east_dbi": 7.46,
+        "west_dbi": 7.46,
+        "east_minus_west_db": 0.0,
+        "east_field_dbi": 7.456688836343091,
+        "west_field_dbi": 7.456688836343091,
+        "accepted_w": 0.00785965,
+        "structure_loss_w": 0.0,
+        "report_bytes": 13604,
+        "solver_s": 0.20136929990258068,
+        "wall_s": 0.21127790003083646
+      },
+      "unloaded": {
+        "case": "baseline_selective/41_unloaded",
+        "segments": 41,
+        "configuration": "continuous",
+        "reactance_ohm": 0,
+        "mirror": false,
+        "gap_m": null,
+        "r_ohm": 54.7793,
+        "x_ohm": 34.4534,
+        "driven_real_a": 0.0130807,
+        "driven_imag_a": -0.00822706,
+        "parasitic_real_a": -0.0038913,
+        "parasitic_imag_a": 0.011002,
+        "ratio_magnitude": 0.7551951913487198,
+        "ratio_phase_deg": 141.64588484491264,
+        "east_dbi": 11.36,
+        "west_dbi": 3.61,
+        "east_minus_west_db": 7.75,
+        "east_field_dbi": 11.362841594834514,
+        "west_field_dbi": 3.6050026267654562,
+        "accepted_w": 0.00654035,
+        "structure_loss_w": 0.0,
+        "report_bytes": 21797,
+        "solver_s": 0.20302440004888922,
+        "wall_s": 0.2570455999812111
+      },
+      "open": {
+        "case": "baseline_selective/41_open",
+        "segments": 41,
+        "configuration": "open",
+        "reactance_ohm": null,
+        "mirror": false,
+        "gap_m": 0.01,
+        "r_ohm": 62.6955,
+        "x_ohm": -0.458498,
+        "driven_real_a": 0.0159493,
+        "driven_imag_a": 0.000116638,
+        "parasitic_real_a": null,
+        "parasitic_imag_a": null,
+        "ratio_magnitude": null,
+        "ratio_phase_deg": null,
+        "east_dbi": 7.34,
+        "west_dbi": 7.63,
+        "east_minus_west_db": -0.29,
+        "east_field_dbi": 7.339383497816893,
+        "west_field_dbi": 7.632817956005872,
+        "accepted_w": 0.00797465,
+        "structure_loss_w": 0.0,
+        "report_bytes": 21716,
+        "solver_s": 0.20617510005831718,
+        "wall_s": 0.21083959995303303
+      }
+    },
+    "81": {
+      "single": {
+        "case": "baseline_selective/81_single",
+        "segments": 81,
+        "configuration": "single",
+        "reactance_ohm": null,
+        "mirror": false,
+        "gap_m": null,
+        "r_ohm": 63.6382,
+        "x_ohm": -0.00204896,
+        "driven_real_a": 0.0157138,
+        "driven_imag_a": 5.05938e-07,
+        "parasitic_real_a": null,
+        "parasitic_imag_a": null,
+        "ratio_magnitude": null,
+        "ratio_phase_deg": null,
+        "east_dbi": 7.46,
+        "west_dbi": 7.46,
+        "east_minus_west_db": 0.0,
+        "east_field_dbi": 7.45756514554329,
+        "west_field_dbi": 7.45756514554329,
+        "accepted_w": 0.0078569,
+        "structure_loss_w": 0.0,
+        "report_bytes": 21484,
+        "solver_s": 0.20183289994020015,
+        "wall_s": 0.2705735999625176
+      },
+      "unloaded": {
+        "case": "baseline_selective/81_unloaded",
+        "segments": 81,
+        "configuration": "continuous",
+        "reactance_ohm": 0,
+        "mirror": false,
+        "gap_m": null,
+        "r_ohm": 54.9798,
+        "x_ohm": 34.6933,
+        "driven_real_a": 0.0130086,
+        "driven_imag_a": -0.00820871,
+        "parasitic_real_a": -0.0038111,
+        "parasitic_imag_a": 0.01098,
+        "ratio_magnitude": 0.7555965287218573,
+        "ratio_phase_deg": 141.39443609229298,
+        "east_dbi": 11.36,
+        "west_dbi": 3.56,
+        "east_minus_west_db": 7.8,
+        "east_field_dbi": 11.364057932911951,
+        "west_field_dbi": 3.5575314516717778,
+        "accepted_w": 0.0065043,
+        "structure_loss_w": 0.0,
+        "report_bytes": 37557,
+        "solver_s": 0.31400759995449334,
+        "wall_s": 0.3194894000189379
+      },
+      "open": {
+        "case": "baseline_selective/81_open",
+        "segments": 81,
+        "configuration": "open",
+        "reactance_ohm": null,
+        "mirror": false,
+        "gap_m": 0.01,
+        "r_ohm": 62.7141,
+        "x_ohm": -0.291009,
+        "driven_real_a": 0.015945,
+        "driven_imag_a": 7.39888e-05,
+        "parasitic_real_a": null,
+        "parasitic_imag_a": null,
+        "ratio_magnitude": null,
+        "ratio_phase_deg": null,
+        "east_dbi": 7.34,
+        "west_dbi": 7.63,
+        "east_minus_west_db": -0.29,
+        "east_field_dbi": 7.3399070000702,
+        "west_field_dbi": 7.634249819417109,
+        "accepted_w": 0.0079725,
+        "structure_loss_w": 0.0,
+        "report_bytes": 37476,
+        "solver_s": 0.32163410005159676,
+        "wall_s": 0.33895930007565767
+      }
+    }
+  },
+  "model_checks": {
+    "open_gap": [
+      {
+        "case": "checks/open_0.005",
+        "segments": 41,
+        "configuration": "open",
+        "reactance_ohm": null,
+        "mirror": false,
+        "gap_m": 0.005,
+        "r_ohm": 62.6939,
+        "x_ohm": -0.458842,
+        "driven_real_a": 0.0159497,
+        "driven_imag_a": 0.000116732,
+        "parasitic_real_a": null,
+        "parasitic_imag_a": null,
+        "ratio_magnitude": null,
+        "ratio_phase_deg": null,
+        "east_dbi": 7.34,
+        "west_dbi": 7.63,
+        "east_minus_west_db": -0.29,
+        "east_field_dbi": 7.339220621249035,
+        "west_field_dbi": 7.633126361112535,
+        "accepted_w": 0.00797485,
+        "structure_loss_w": 0.0,
+        "report_bytes": 21716,
+        "solver_s": 0.20081980002578348,
+        "wall_s": 0.2077922000316903
+      },
+      {
+        "case": "checks/open_0.02",
+        "segments": 41,
+        "configuration": "open",
+        "reactance_ohm": null,
+        "mirror": false,
+        "gap_m": 0.02,
+        "r_ohm": 62.6986,
+        "x_ohm": -0.457823,
+        "driven_real_a": 0.0159485,
+        "driven_imag_a": 0.000116455,
+        "parasitic_real_a": null,
+        "parasitic_imag_a": null,
+        "ratio_magnitude": null,
+        "ratio_phase_deg": null,
+        "east_dbi": 7.34,
+        "west_dbi": 7.63,
+        "east_minus_west_db": -0.29,
+        "east_field_dbi": 7.339709258142003,
+        "west_field_dbi": 7.6323054363615235,
+        "accepted_w": 0.00797425,
+        "structure_loss_w": 0.0,
+        "report_bytes": 21716,
+        "solver_s": 0.2013679000083357,
+        "wall_s": 0.20733199990354478
+      }
+    ],
+    "high_reactance": [
+      {
+        "case": "checks/high_-100000",
+        "segments": 41,
+        "configuration": "continuous",
+        "reactance_ohm": -100000,
+        "mirror": false,
+        "gap_m": null,
+        "r_ohm": 62.7408,
+        "x_ohm": -0.448559,
+        "driven_real_a": 0.0159378,
+        "driven_imag_a": 0.000113946,
+        "parasitic_real_a": -4.6912e-06,
+        "parasitic_imag_a": -5.9218e-06,
+        "ratio_magnitude": 0.00047400591910790404,
+        "ratio_phase_deg": -128.79559273254173,
+        "east_dbi": 7.34,
+        "west_dbi": 7.62,
+        "east_minus_west_db": -0.28,
+        "east_field_dbi": 7.344350454138869,
+        "west_field_dbi": 7.624988606767706,
+        "accepted_w": 0.0079689,
+        "structure_loss_w": 0.0,
+        "report_bytes": 22199,
+        "solver_s": 0.20187410002108663,
+        "wall_s": 0.20811010000761598
+      },
+      {
+        "case": "checks/high_+100000",
+        "segments": 41,
+        "configuration": "continuous",
+        "reactance_ohm": 100000,
+        "mirror": false,
+        "gap_m": null,
+        "r_ohm": 62.7846,
+        "x_ohm": -0.438848,
+        "driven_real_a": 0.0159267,
+        "driven_imag_a": 0.000111323,
+        "parasitic_real_a": 4.6815e-06,
+        "parasitic_imag_a": 5.9229e-06,
+        "ratio_magnitude": 0.00047401305347660467,
+        "ratio_phase_deg": 51.27644427067056,
+        "east_dbi": 7.35,
+        "west_dbi": 7.62,
+        "east_minus_west_db": -0.27,
+        "east_field_dbi": 7.349156273168842,
+        "west_field_dbi": 7.617352377449658,
+        "accepted_w": 0.00796335,
+        "structure_loss_w": 0.0,
+        "report_bytes": 22199,
+        "solver_s": 0.1996731999097392,
+        "wall_s": 0.20673990005161613
+      }
+    ],
+    "load_sign": [
+      [
+        {
+          "case": "checks/ld4_-100",
+          "segments": 41,
+          "configuration": "continuous",
+          "reactance_ohm": -100,
+          "mirror": false,
+          "gap_m": null,
+          "r_ohm": 44.8824,
+          "x_ohm": 5.89461,
+          "driven_real_a": 0.0219027,
+          "driven_imag_a": -0.00287658,
+          "parasitic_real_a": -0.0086555,
+          "parasitic_imag_a": -0.0018017,
+          "ratio_magnitude": 0.4002133802412606,
+          "ratio_phase_deg": -160.7593234210082,
+          "east_dbi": 7.22,
+          "west_dbi": 9.85,
+          "east_minus_west_db": -2.63,
+          "east_field_dbi": 7.216281397835891,
+          "west_field_dbi": 9.848275881911393,
+          "accepted_w": 0.01095135,
+          "structure_loss_w": 0.0,
+          "report_bytes": 22199,
+          "solver_s": 0.2040802000556141,
+          "wall_s": 0.29472349991556257
+        },
+        {
+          "case": "checks/ld0_-100",
+          "segments": 41,
+          "configuration": "continuous",
+          "reactance_ohm": -100,
+          "mirror": false,
+          "gap_m": null,
+          "r_ohm": 44.8824,
+          "x_ohm": 5.89461,
+          "driven_real_a": 0.0219027,
+          "driven_imag_a": -0.00287658,
+          "parasitic_real_a": -0.0086555,
+          "parasitic_imag_a": -0.0018017,
+          "ratio_magnitude": 0.4002133802412606,
+          "ratio_phase_deg": -160.7593234210082,
+          "east_dbi": 7.22,
+          "west_dbi": 9.85,
+          "east_minus_west_db": -2.63,
+          "east_field_dbi": 7.216281397835891,
+          "west_field_dbi": 9.848275881911393,
+          "accepted_w": 0.01095135,
+          "structure_loss_w": 0.0,
+          "report_bytes": 22191,
+          "solver_s": 0.26894440001342446,
+          "wall_s": 0.27539470000192523
+        }
+      ],
+      [
+        {
+          "case": "checks/ld4_+100",
+          "segments": 41,
+          "configuration": "continuous",
+          "reactance_ohm": 100,
+          "mirror": false,
+          "gap_m": null,
+          "r_ohm": 76.3309,
+          "x_ohm": 12.9874,
+          "driven_real_a": 0.0127323,
+          "driven_imag_a": -0.00216634,
+          "parasitic_real_a": 0.0014502,
+          "parasitic_imag_a": 0.0049956,
+          "ratio_magnitude": 0.40276599608015146,
+          "ratio_phase_deg": 83.46835883349046,
+          "east_dbi": 9.49,
+          "west_dbi": 3.12,
+          "east_minus_west_db": 6.37,
+          "east_field_dbi": 9.491534230390288,
+          "west_field_dbi": 3.1196757016434558,
+          "accepted_w": 0.00636615,
+          "structure_loss_w": 0.0,
+          "report_bytes": 22199,
+          "solver_s": 0.2151140000205487,
+          "wall_s": 0.302620799979195
+        },
+        {
+          "case": "checks/ld0_+100",
+          "segments": 41,
+          "configuration": "continuous",
+          "reactance_ohm": 100,
+          "mirror": false,
+          "gap_m": null,
+          "r_ohm": 76.3309,
+          "x_ohm": 12.9874,
+          "driven_real_a": 0.0127323,
+          "driven_imag_a": -0.00216634,
+          "parasitic_real_a": 0.0014502,
+          "parasitic_imag_a": 0.0049956,
+          "ratio_magnitude": 0.40276599608015146,
+          "ratio_phase_deg": 83.46835883349046,
+          "east_dbi": 9.49,
+          "west_dbi": 3.12,
+          "east_minus_west_db": 6.37,
+          "east_field_dbi": 9.491534230390288,
+          "west_field_dbi": 3.1196757016434558,
+          "accepted_w": 0.00636615,
+          "structure_loss_w": 0.0,
+          "report_bytes": 22191,
+          "solver_s": 0.2878314999397844,
+          "wall_s": 0.29318749997764826
+        }
+      ]
+    ]
+  },
+  "sweep41": {
+    "wall_s": 23.248650899971835,
+    "solver_s": 20.827983999508433,
+    "evaluations": 101,
+    "max_west_minus_east": {
+      "case": "sweep41\\037",
+      "segments": 41,
+      "configuration": "continuous",
+      "reactance_ohm": -130,
+      "mirror": false,
+      "gap_m": null,
+      "r_ohm": 47.652,
+      "x_ohm": 3.10429,
+      "driven_real_a": 0.0208968,
+      "driven_imag_a": -0.00136132,
+      "parasitic_real_a": -0.006366,
+      "parasitic_imag_a": -0.0025486,
+      "ratio_magnitude": 0.32745228137963067,
+      "ratio_phase_deg": -154.45426178084145,
+      "east_dbi": 6.78,
+      "west_dbi": 9.63,
+      "east_minus_west_db": -2.85,
+      "east_field_dbi": 6.77729449822383,
+      "west_field_dbi": 9.630477598388092,
+      "accepted_w": 0.0104484,
+      "structure_loss_w": 0.0,
+      "report_bytes": 22199,
+      "solver_s": 0.19931369996629655,
+      "wall_s": 0.20414839999284595
+    },
+    "max_current_ratio": {
+      "case": "sweep41\\050",
+      "segments": 41,
+      "configuration": "continuous",
+      "reactance_ohm": 0,
+      "mirror": false,
+      "gap_m": null,
+      "r_ohm": 54.7793,
+      "x_ohm": 34.4534,
+      "driven_real_a": 0.0130807,
+      "driven_imag_a": -0.00822706,
+      "parasitic_real_a": -0.0038913,
+      "parasitic_imag_a": 0.011002,
+      "ratio_magnitude": 0.7551951913487198,
+      "ratio_phase_deg": 141.64588484491264,
+      "east_dbi": 11.36,
+      "west_dbi": 3.61,
+      "east_minus_west_db": 7.75,
+      "east_field_dbi": 11.362841594834514,
+      "west_field_dbi": 3.6050026267654562,
+      "accepted_w": 0.00654035,
+      "structure_loss_w": 0.0,
+      "report_bytes": 21797,
+      "solver_s": 0.18150930001866072,
+      "wall_s": 0.21983219997491688
+    },
+    "min_feed_r": {
+      "case": "sweep41\\045",
+      "segments": 41,
+      "configuration": "continuous",
+      "reactance_ohm": -50,
+      "mirror": false,
+      "gap_m": null,
+      "r_ohm": 40.9946,
+      "x_ohm": 17.0144,
+      "driven_real_a": 0.020809,
+      "driven_imag_a": -0.00863652,
+      "parasitic_real_a": -0.012252,
+      "parasitic_imag_a": 0.0050777,
+      "ratio_magnitude": 0.5886588540866369,
+      "ratio_phase_deg": -179.97070381245578,
+      "east_dbi": 9.34,
+      "west_dbi": 9.52,
+      "east_minus_west_db": -0.18,
+      "east_field_dbi": 9.34007565024358,
+      "west_field_dbi": 9.520503248754736,
+      "accepted_w": 0.0104045,
+      "structure_loss_w": 0.0,
+      "report_bytes": 22199,
+      "solver_s": 0.1971962999086827,
+      "wall_s": 0.20381109998561442
+    },
+    "phase_range_deg": [
+      -179.97070381245578,
+      174.03769655831192
+    ],
+    "east_sampled_local_maxima": [
+      0
+    ],
+    "west_sampled_local_maxima": [
+      -80
+    ]
+  },
+  "sweep81": {
+    "wall_s": 34.42702280008234,
+    "solver_s": 32.411391100031324,
+    "evaluations": 101,
+    "max_west_minus_east": {
+      "case": "sweep81\\037",
+      "segments": 81,
+      "configuration": "continuous",
+      "reactance_ohm": -130,
+      "mirror": false,
+      "gap_m": null,
+      "r_ohm": 47.6304,
+      "x_ohm": 3.33309,
+      "driven_real_a": 0.0208927,
+      "driven_imag_a": -0.00146203,
+      "parasitic_real_a": -0.0063934,
+      "parasitic_imag_a": -0.0025074,
+      "ratio_magnitude": 0.32790166887934036,
+      "ratio_phase_deg": -154.58267861258858,
+      "east_dbi": 6.78,
+      "west_dbi": 9.64,
+      "east_minus_west_db": -2.86,
+      "east_field_dbi": 6.782571250804024,
+      "west_field_dbi": 9.635348265885254,
+      "accepted_w": 0.01044635,
+      "structure_loss_w": 0.0,
+      "report_bytes": 37959,
+      "solver_s": 0.33033100003376603,
+      "wall_s": 0.33495679998304695
+    },
+    "max_current_ratio": {
+      "case": "sweep81\\050",
+      "segments": 81,
+      "configuration": "continuous",
+      "reactance_ohm": 0,
+      "mirror": false,
+      "gap_m": null,
+      "r_ohm": 54.9798,
+      "x_ohm": 34.6933,
+      "driven_real_a": 0.0130086,
+      "driven_imag_a": -0.00820871,
+      "parasitic_real_a": -0.0038111,
+      "parasitic_imag_a": 0.01098,
+      "ratio_magnitude": 0.7555965287218573,
+      "ratio_phase_deg": 141.39443609229298,
+      "east_dbi": 11.36,
+      "west_dbi": 3.56,
+      "east_minus_west_db": 7.8,
+      "east_field_dbi": 11.364057932911951,
+      "west_field_dbi": 3.5575314516717778,
+      "accepted_w": 0.0065043,
+      "structure_loss_w": 0.0,
+      "report_bytes": 37557,
+      "solver_s": 0.3106085000326857,
+      "wall_s": 0.3481907000532374
+    },
+    "min_feed_r": {
+      "case": "sweep81\\045",
+      "segments": 81,
+      "configuration": "continuous",
+      "reactance_ohm": -50,
+      "mirror": false,
+      "gap_m": null,
+      "r_ohm": 41.0303,
+      "x_ohm": 17.3227,
+      "driven_real_a": 0.0206852,
+      "driven_imag_a": -0.00873314,
+      "parasitic_real_a": -0.012183,
+      "parasitic_imag_a": 0.0051837,
+      "ratio_magnitude": 0.5896692233407551,
+      "ratio_phase_deg": 179.84002537854767,
+      "east_dbi": 9.36,
+      "west_dbi": 9.51,
+      "east_minus_west_db": -0.15,
+      "east_field_dbi": 9.35788218644683,
+      "west_field_dbi": 9.511693871560906,
+      "accepted_w": 0.0103426,
+      "structure_loss_w": 0.0,
+      "report_bytes": 37959,
+      "solver_s": 0.32991289999336004,
+      "wall_s": 0.37889849999919534
+    },
+    "phase_range_deg": [
+      -175.01507334430624,
+      179.84002537854767
+    ],
+    "east_sampled_local_maxima": [
+      0
+    ],
+    "west_sampled_local_maxima": [
+      -80
+    ]
+  },
+  "opt41": {
+    "east": {
+      "best": {
+        "case": "opt_east_41\\13",
+        "segments": 41,
+        "configuration": "continuous",
+        "reactance_ohm": 1.2269241877260764,
+        "mirror": false,
+        "gap_m": null,
+        "r_ohm": 55.4634,
+        "x_ohm": 34.6009,
+        "driven_real_a": 0.0129787,
+        "driven_imag_a": -0.0080968,
+        "parasitic_real_a": -0.0036785,
+        "parasitic_imag_a": 0.010951,
+        "ratio_magnitude": 0.7551900539213051,
+        "ratio_phase_deg": 140.52557567754536,
+        "east_dbi": 11.36,
+        "west_dbi": 3.34,
+        "east_minus_west_db": 8.02,
+        "east_field_dbi": 11.363820772287914,
+        "west_field_dbi": 3.339865059572238,
+        "accepted_w": 0.00648935,
+        "structure_loss_w": 0.0,
+        "report_bytes": 22199,
+        "solver_s": 0.21082839998416603,
+        "wall_s": 0.2802841999800876
+      },
+      "final_interval_ohm": [
+        1.1456180001682426,
+        1.30823037528391
+      ],
+      "evaluations": 13,
+      "solver_s": 2.690779200056568,
+      "wall_s": 3.0111015000147745
+    },
+    "west": {
+      "best": {
+        "case": "opt_west_41\\13",
+        "segments": 41,
+        "configuration": "continuous",
+        "reactance_ohm": -80.05024998740642,
+        "mirror": false,
+        "gap_m": null,
+        "r_ohm": 42.8881,
+        "x_ohm": 9.02045,
+        "driven_real_a": 0.0223287,
+        "driven_imag_a": -0.00469629,
+        "parasitic_real_a": -0.010593,
+        "parasitic_imag_a": -0.00026231,
+        "ratio_magnitude": 0.46439674109353934,
+        "ratio_phase_deg": -166.70387087332114,
+        "east_dbi": 7.81,
+        "west_dbi": 9.92,
+        "east_minus_west_db": -2.11,
+        "east_field_dbi": 7.812393349670489,
+        "west_field_dbi": 9.919486180604899,
+        "accepted_w": 0.01116435,
+        "structure_loss_w": 0.0,
+        "report_bytes": 22199,
+        "solver_s": 0.20663219993002713,
+        "wall_s": 0.5963217000244185
+      },
+      "final_interval_ohm": [
+        -80.13155617496425,
+        -79.96894379984859
+      ],
+      "evaluations": 13,
+      "solver_s": 2.7230623001232743,
+      "wall_s": 3.2985143000259995
+    }
+  },
+  "opt81": {
+    "east": {
+      "best": {
+        "case": "opt_east_81\\08",
+        "segments": 81,
+        "configuration": "continuous",
+        "reactance_ohm": 0.8203932499369093,
+        "mirror": false,
+        "gap_m": null,
+        "r_ohm": 55.4379,
+        "x_ohm": 34.791,
+        "driven_real_a": 0.0129414,
+        "driven_imag_a": -0.00812158,
+        "parasitic_real_a": -0.0036695,
+        "parasitic_imag_a": 0.010946,
+        "ratio_magnitude": 0.7556056385536449,
+        "ratio_phase_deg": 140.64401366983805,
+        "east_dbi": 11.36,
+        "west_dbi": 3.38,
+        "east_minus_west_db": 7.98,
+        "east_field_dbi": 11.364645265497549,
+        "west_field_dbi": 3.38022792053279,
+        "accepted_w": 0.0064707,
+        "structure_loss_w": 0.0,
+        "report_bytes": 37959,
+        "solver_s": 0.3351306999102235,
+        "wall_s": 0.34241010004188865
+      },
+      "final_interval_ohm": [
+        0.7198932751240786,
+        0.882505650239746
+      ],
+      "evaluations": 13,
+      "solver_s": 4.283854599925689,
+      "wall_s": 4.459447000059299
+    },
+    "west": {
+      "best": {
+        "case": "opt_west_81\\12",
+        "segments": 81,
+        "configuration": "continuous",
+        "reactance_ohm": -80.5956684745184,
+        "mirror": false,
+        "gap_m": null,
+        "r_ohm": 42.9341,
+        "x_ohm": 9.1856,
+        "driven_real_a": 0.022272,
+        "driven_imag_a": -0.00476502,
+        "parasitic_real_a": -0.010547,
+        "parasitic_imag_a": -0.00023049,
+        "ratio_magnitude": 0.46318518512873424,
+        "ratio_phase_deg": -166.67189754106187,
+        "east_dbi": 7.81,
+        "west_dbi": 9.92,
+        "east_minus_west_db": -2.11,
+        "east_field_dbi": 7.805754109310957,
+        "west_field_dbi": 9.920357159513689,
+        "accepted_w": 0.011136,
+        "structure_loss_w": 0.0,
+        "report_bytes": 37959,
+        "solver_s": 0.44314320001285523,
+        "wall_s": 0.4483881000196561
+      },
+      "final_interval_ohm": [
+        -80.65778087482124,
+        -80.49516849970558
+      ],
+      "evaluations": 13,
+      "solver_s": 4.555682200123556,
+      "wall_s": 4.724648799980059
+    }
+  },
+  "fixed_reeval_81": {
+    "east": {
+      "case": "checks/recheck_east_on_81",
+      "segments": 81,
+      "configuration": "continuous",
+      "reactance_ohm": 1.2269241877260764,
+      "mirror": false,
+      "gap_m": null,
+      "r_ohm": 55.6658,
+      "x_ohm": 34.835,
+      "driven_real_a": 0.012909,
+      "driven_imag_a": -0.00807832,
+      "parasitic_real_a": -0.0036004,
+      "parasitic_imag_a": 0.010928,
+      "ratio_magnitude": 0.7555549290753337,
+      "ratio_phase_deg": 140.27318414909902,
+      "east_dbi": 11.36,
+      "west_dbi": 3.29,
+      "east_minus_west_db": 8.07,
+      "east_field_dbi": 11.364596018729037,
+      "west_field_dbi": 3.2918414598029293,
+      "accepted_w": 0.0064545,
+      "structure_loss_w": 0.0,
+      "report_bytes": 37959,
+      "solver_s": 0.3326482999837026,
+      "wall_s": 0.340988100040704
+    },
+    "west": {
+      "case": "checks/recheck_west_on_81",
+      "segments": 81,
+      "configuration": "continuous",
+      "reactance_ohm": -80.05024998740642,
+      "mirror": false,
+      "gap_m": null,
+      "r_ohm": 42.8817,
+      "x_ohm": 9.2908,
+      "driven_real_a": 0.0222744,
+      "driven_imag_a": -0.00482598,
+      "parasitic_real_a": -0.0106,
+      "parasitic_imag_a": -0.00016936,
+      "ratio_magnitude": 0.4651510684197278,
+      "ratio_phase_deg": -166.85986397007082,
+      "east_dbi": 7.83,
+      "west_dbi": 9.92,
+      "east_minus_west_db": -2.09,
+      "east_field_dbi": 7.826508201632318,
+      "west_field_dbi": 9.920296272913454,
+      "accepted_w": 0.0111372,
+      "structure_loss_w": 0.0,
+      "report_bytes": 37959,
+      "solver_s": 0.34847139997873455,
+      "wall_s": 0.3565305999945849
+    }
+  },
+  "mirror_check": {
+    "east": {
+      "max_gain_difference_dbi": 0.0,
+      "original": {
+        "case": "patterns/81_east",
+        "segments": 81,
+        "configuration": "continuous",
+        "reactance_ohm": 0.8203932499369093,
+        "mirror": false,
+        "gap_m": null,
+        "r_ohm": 55.4379,
+        "x_ohm": 34.791,
+        "driven_real_a": 0.0129414,
+        "driven_imag_a": -0.00812158,
+        "parasitic_real_a": -0.0036695,
+        "parasitic_imag_a": 0.010946,
+        "ratio_magnitude": 0.7556056385536449,
+        "ratio_phase_deg": 140.64401366983805,
+        "east_dbi": 11.36,
+        "west_dbi": 3.38,
+        "east_minus_west_db": 7.98,
+        "east_field_dbi": 11.364645265497549,
+        "west_field_dbi": 3.38022792053279,
+        "accepted_w": 0.0064707,
+        "structure_loss_w": 0.0,
+        "report_bytes": 4034435,
+        "solver_s": 8.431677700020373,
+        "wall_s": 8.966790599981323,
+        "peak_dbi": 11.69,
+        "peak_elevation_deg": 25.0,
+        "peak_phi_deg": 0.0,
+        "low_angle_dbi": {
+          "5": [
+            2.19,
+            -5.19
+          ],
+          "10": [
+            7.58,
+            0.07
+          ],
+          "15": [
+            10.14,
+            2.44
+          ],
+          "20": [
+            11.36,
+            3.38
+          ],
+          "25": [
+            11.69,
+            3.33
+          ],
+          "30": [
+            11.32,
+            2.47
+          ]
+        }
+      },
+      "mirrored": {
+        "case": "patterns/81_mirror_east",
+        "segments": 81,
+        "configuration": "continuous",
+        "reactance_ohm": 0.8203932499369093,
+        "mirror": true,
+        "gap_m": null,
+        "r_ohm": 55.4379,
+        "x_ohm": 34.791,
+        "driven_real_a": 0.0129414,
+        "driven_imag_a": -0.00812158,
+        "parasitic_real_a": -0.0036695,
+        "parasitic_imag_a": 0.010946,
+        "ratio_magnitude": 0.7556056385536449,
+        "ratio_phase_deg": 140.64401366983805,
+        "east_dbi": 3.38,
+        "west_dbi": 11.36,
+        "east_minus_west_db": -7.98,
+        "east_field_dbi": 3.38022792053279,
+        "west_field_dbi": 11.364645265497549,
+        "accepted_w": 0.0064707,
+        "structure_loss_w": 0.0,
+        "report_bytes": 4034435,
+        "solver_s": 8.147131399950013,
+        "wall_s": 8.787598900031298,
+        "peak_dbi": 11.69,
+        "peak_elevation_deg": 25.0,
+        "peak_phi_deg": 180.0,
+        "low_angle_dbi": {
+          "5": [
+            -5.19,
+            2.19
+          ],
+          "10": [
+            0.07,
+            7.58
+          ],
+          "15": [
+            2.44,
+            10.14
+          ],
+          "20": [
+            3.38,
+            11.36
+          ],
+          "25": [
+            3.33,
+            11.69
+          ],
+          "30": [
+            2.47,
+            11.32
+          ]
+        }
+      }
+    },
+    "west": {
+      "max_gain_difference_dbi": 0.0,
+      "original": {
+        "case": "patterns/81_west",
+        "segments": 81,
+        "configuration": "continuous",
+        "reactance_ohm": -80.5956684745184,
+        "mirror": false,
+        "gap_m": null,
+        "r_ohm": 42.9341,
+        "x_ohm": 9.1856,
+        "driven_real_a": 0.022272,
+        "driven_imag_a": -0.00476502,
+        "parasitic_real_a": -0.010547,
+        "parasitic_imag_a": -0.00023049,
+        "ratio_magnitude": 0.46318518512873424,
+        "ratio_phase_deg": -166.67189754106187,
+        "east_dbi": 7.81,
+        "west_dbi": 9.92,
+        "east_minus_west_db": -2.11,
+        "east_field_dbi": 7.805754109310957,
+        "west_field_dbi": 9.920357159513689,
+        "accepted_w": 0.011136,
+        "structure_loss_w": 0.0,
+        "report_bytes": 4034435,
+        "solver_s": 8.533475200063549,
+        "wall_s": 9.108712599962018,
+        "peak_dbi": 10.22,
+        "peak_elevation_deg": 24.0,
+        "peak_phi_deg": 180.0,
+        "low_angle_dbi": {
+          "5": [
+            -1.22,
+            0.79
+          ],
+          "10": [
+            4.14,
+            6.17
+          ],
+          "15": [
+            6.65,
+            8.72
+          ],
+          "20": [
+            7.81,
+            9.92
+          ],
+          "25": [
+            8.05,
+            10.22
+          ],
+          "30": [
+            7.57,
+            9.82
+          ]
+        }
+      },
+      "mirrored": {
+        "case": "patterns/81_mirror_west",
+        "segments": 81,
+        "configuration": "continuous",
+        "reactance_ohm": -80.5956684745184,
+        "mirror": true,
+        "gap_m": null,
+        "r_ohm": 42.9341,
+        "x_ohm": 9.1856,
+        "driven_real_a": 0.022272,
+        "driven_imag_a": -0.00476502,
+        "parasitic_real_a": -0.010547,
+        "parasitic_imag_a": -0.00023049,
+        "ratio_magnitude": 0.46318518512873424,
+        "ratio_phase_deg": -166.67189754106187,
+        "east_dbi": 9.92,
+        "west_dbi": 7.81,
+        "east_minus_west_db": 2.11,
+        "east_field_dbi": 9.920357159513689,
+        "west_field_dbi": 7.805754109310957,
+        "accepted_w": 0.011136,
+        "structure_loss_w": 0.0,
+        "report_bytes": 4034435,
+        "solver_s": 8.160479199956171,
+        "wall_s": 8.679345899960026,
+        "peak_dbi": 10.22,
+        "peak_elevation_deg": 24.0,
+        "peak_phi_deg": 0.0,
+        "low_angle_dbi": {
+          "5": [
+            0.79,
+            -1.22
+          ],
+          "10": [
+            6.17,
+            4.14
+          ],
+          "15": [
+            8.72,
+            6.65
+          ],
+          "20": [
+            9.92,
+            7.81
+          ],
+          "25": [
+            10.22,
+            8.05
+          ],
+          "30": [
+            9.82,
+            7.57
+          ]
+        }
+      }
+    }
+  },
+  "benchmark": {
+    "full": {
+      "evaluations": 5,
+      "median_solver_s": 4.877215700107627,
+      "report_bytes": 4018675
+    },
+    "selective": {
+      "evaluations": 5,
+      "median_solver_s": 0.19828250003047287,
+      "report_bytes": 22199
+    }
+  },
+  "patterns": {
+    "41_single": {
+      "case": "patterns/41_single",
+      "segments": 41,
+      "configuration": "single",
+      "reactance_ohm": null,
+      "mirror": false,
+      "gap_m": null,
+      "r_ohm": 63.6155,
+      "x_ohm": -0.168649,
+      "driven_real_a": 0.0157193,
+      "driven_imag_a": 4.16729e-05,
+      "parasitic_real_a": null,
+      "parasitic_imag_a": null,
+      "ratio_magnitude": null,
+      "ratio_phase_deg": null,
+      "east_dbi": 7.46,
+      "west_dbi": 7.46,
+      "east_minus_west_db": 0.0,
+      "east_field_dbi": 7.456688836343091,
+      "west_field_dbi": 7.456688836343091,
+      "accepted_w": 0.00785965,
+      "structure_loss_w": 0.0,
+      "report_bytes": 4010080,
+      "solver_s": 3.1470604999922216,
+      "wall_s": 3.776678499998525,
+      "peak_dbi": 7.93,
+      "peak_elevation_deg": 26.0,
+      "peak_phi_deg": 0.0,
+      "low_angle_dbi": {
+        "5": [
+          -1.93,
+          -1.93
+        ],
+        "10": [
+          3.5,
+          3.5
+        ],
+        "15": [
+          6.13,
+          6.13
+        ],
+        "20": [
+          7.46,
+          7.46
+        ],
+        "25": [
+          7.92,
+          7.92
+        ],
+        "30": [
+          7.72,
+          7.72
+        ]
+      }
+    },
+    "41_unloaded": {
+      "case": "patterns/41_unloaded",
+      "segments": 41,
+      "configuration": "continuous",
+      "reactance_ohm": 0,
+      "mirror": false,
+      "gap_m": null,
+      "r_ohm": 54.7793,
+      "x_ohm": 34.4534,
+      "driven_real_a": 0.0130807,
+      "driven_imag_a": -0.00822706,
+      "parasitic_real_a": -0.0038913,
+      "parasitic_imag_a": 0.011002,
+      "ratio_magnitude": 0.7551951913487198,
+      "ratio_phase_deg": 141.64588484491264,
+      "east_dbi": 11.36,
+      "west_dbi": 3.61,
+      "east_minus_west_db": 7.75,
+      "east_field_dbi": 11.362841594834514,
+      "west_field_dbi": 3.6050026267654562,
+      "accepted_w": 0.00654035,
+      "structure_loss_w": 0.0,
+      "report_bytes": 4018273,
+      "solver_s": 5.176036699907854,
+      "wall_s": 5.736927599995397,
+      "peak_dbi": 11.69,
+      "peak_elevation_deg": 25.0,
+      "peak_phi_deg": 0.0,
+      "low_angle_dbi": {
+        "5": [
+          2.19,
+          -4.98
+        ],
+        "10": [
+          7.58,
+          0.29
+        ],
+        "15": [
+          10.14,
+          2.66
+        ],
+        "20": [
+          11.36,
+          3.61
+        ],
+        "25": [
+          11.69,
+          3.56
+        ],
+        "30": [
+          11.31,
+          2.72
+        ]
+      }
+    },
+    "41_open": {
+      "case": "patterns/41_open",
+      "segments": 41,
+      "configuration": "open",
+      "reactance_ohm": null,
+      "mirror": false,
+      "gap_m": 0.01,
+      "r_ohm": 62.6955,
+      "x_ohm": -0.458498,
+      "driven_real_a": 0.0159493,
+      "driven_imag_a": 0.000116638,
+      "parasitic_real_a": null,
+      "parasitic_imag_a": null,
+      "ratio_magnitude": null,
+      "ratio_phase_deg": null,
+      "east_dbi": 7.34,
+      "west_dbi": 7.63,
+      "east_minus_west_db": -0.29,
+      "east_field_dbi": 7.339383497816893,
+      "west_field_dbi": 7.632817956005872,
+      "accepted_w": 0.00797465,
+      "structure_loss_w": 0.0,
+      "report_bytes": 4018192,
+      "solver_s": 5.025125999934971,
+      "wall_s": 5.714214700041339,
+      "peak_dbi": 8.1,
+      "peak_elevation_deg": 26.0,
+      "peak_phi_deg": 180.0,
+      "low_angle_dbi": {
+        "5": [
+          -2.04,
+          -1.74
+        ],
+        "10": [
+          3.38,
+          3.68
+        ],
+        "15": [
+          6.02,
+          6.31
+        ],
+        "20": [
+          7.34,
+          7.63
+        ],
+        "25": [
+          7.8,
+          8.09
+        ],
+        "30": [
+          7.59,
+          7.88
+        ]
+      }
+    },
+    "41_east": {
+      "case": "patterns/41_east",
+      "segments": 41,
+      "configuration": "continuous",
+      "reactance_ohm": 1.2269241877260764,
+      "mirror": false,
+      "gap_m": null,
+      "r_ohm": 55.4634,
+      "x_ohm": 34.6009,
+      "driven_real_a": 0.0129787,
+      "driven_imag_a": -0.0080968,
+      "parasitic_real_a": -0.0036785,
+      "parasitic_imag_a": 0.010951,
+      "ratio_magnitude": 0.7551900539213051,
+      "ratio_phase_deg": 140.52557567754536,
+      "east_dbi": 11.36,
+      "west_dbi": 3.34,
+      "east_minus_west_db": 8.02,
+      "east_field_dbi": 11.363820772287914,
+      "west_field_dbi": 3.339865059572238,
+      "accepted_w": 0.00648935,
+      "structure_loss_w": 0.0,
+      "report_bytes": 4018675,
+      "solver_s": 5.1550267999991775,
+      "wall_s": 5.815914700040594,
+      "peak_dbi": 11.69,
+      "peak_elevation_deg": 25.0,
+      "peak_phi_deg": 0.0,
+      "low_angle_dbi": {
+        "5": [
+          2.19,
+          -5.23
+        ],
+        "10": [
+          7.57,
+          0.04
+        ],
+        "15": [
+          10.14,
+          2.4
+        ],
+        "20": [
+          11.36,
+          3.34
+        ],
+        "25": [
+          11.69,
+          3.29
+        ],
+        "30": [
+          11.32,
+          2.43
+        ]
+      }
+    },
+    "41_west": {
+      "case": "patterns/41_west",
+      "segments": 41,
+      "configuration": "continuous",
+      "reactance_ohm": -80.05024998740642,
+      "mirror": false,
+      "gap_m": null,
+      "r_ohm": 42.8881,
+      "x_ohm": 9.02045,
+      "driven_real_a": 0.0223287,
+      "driven_imag_a": -0.00469629,
+      "parasitic_real_a": -0.010593,
+      "parasitic_imag_a": -0.00026231,
+      "ratio_magnitude": 0.46439674109353934,
+      "ratio_phase_deg": -166.70387087332114,
+      "east_dbi": 7.81,
+      "west_dbi": 9.92,
+      "east_minus_west_db": -2.11,
+      "east_field_dbi": 7.812393349670489,
+      "west_field_dbi": 9.919486180604899,
+      "accepted_w": 0.01116435,
+      "structure_loss_w": 0.0,
+      "report_bytes": 4018675,
+      "solver_s": 4.714200899936259,
+      "wall_s": 5.219880499993451,
+      "peak_dbi": 10.22,
+      "peak_elevation_deg": 24.0,
+      "peak_phi_deg": 180.0,
+      "low_angle_dbi": {
+        "5": [
+          -1.21,
+          0.79
+        ],
+        "10": [
+          4.14,
+          6.17
+        ],
+        "15": [
+          6.66,
+          8.72
+        ],
+        "20": [
+          7.81,
+          9.92
+        ],
+        "25": [
+          8.05,
+          10.22
+        ],
+        "30": [
+          7.58,
+          9.82
+        ]
+      }
+    },
+    "81_single": {
+      "case": "patterns/81_single",
+      "segments": 81,
+      "configuration": "single",
+      "reactance_ohm": null,
+      "mirror": false,
+      "gap_m": null,
+      "r_ohm": 63.6382,
+      "x_ohm": -0.00204896,
+      "driven_real_a": 0.0157138,
+      "driven_imag_a": 5.05938e-07,
+      "parasitic_real_a": null,
+      "parasitic_imag_a": null,
+      "ratio_magnitude": null,
+      "ratio_phase_deg": null,
+      "east_dbi": 7.46,
+      "west_dbi": 7.46,
+      "east_minus_west_db": 0.0,
+      "east_field_dbi": 7.45756514554329,
+      "west_field_dbi": 7.45756514554329,
+      "accepted_w": 0.0078569,
+      "structure_loss_w": 0.0,
+      "report_bytes": 4017960,
+      "solver_s": 4.464148400002159,
+      "wall_s": 5.077635699999519,
+      "peak_dbi": 7.93,
+      "peak_elevation_deg": 26.0,
+      "peak_phi_deg": 0.0,
+      "low_angle_dbi": {
+        "5": [
+          -1.93,
+          -1.93
+        ],
+        "10": [
+          3.5,
+          3.5
+        ],
+        "15": [
+          6.13,
+          6.13
+        ],
+        "20": [
+          7.46,
+          7.46
+        ],
+        "25": [
+          7.92,
+          7.92
+        ],
+        "30": [
+          7.72,
+          7.72
+        ]
+      }
+    },
+    "81_unloaded": {
+      "case": "patterns/81_unloaded",
+      "segments": 81,
+      "configuration": "continuous",
+      "reactance_ohm": 0,
+      "mirror": false,
+      "gap_m": null,
+      "r_ohm": 54.9798,
+      "x_ohm": 34.6933,
+      "driven_real_a": 0.0130086,
+      "driven_imag_a": -0.00820871,
+      "parasitic_real_a": -0.0038111,
+      "parasitic_imag_a": 0.01098,
+      "ratio_magnitude": 0.7555965287218573,
+      "ratio_phase_deg": 141.39443609229298,
+      "east_dbi": 11.36,
+      "west_dbi": 3.56,
+      "east_minus_west_db": 7.8,
+      "east_field_dbi": 11.364057932911951,
+      "west_field_dbi": 3.5575314516717778,
+      "accepted_w": 0.0065043,
+      "structure_loss_w": 0.0,
+      "report_bytes": 4034033,
+      "solver_s": 8.219578900025226,
+      "wall_s": 8.808551599970087,
+      "peak_dbi": 11.69,
+      "peak_elevation_deg": 25.0,
+      "peak_phi_deg": 0.0,
+      "low_angle_dbi": {
+        "5": [
+          2.19,
+          -5.03
+        ],
+        "10": [
+          7.58,
+          0.24
+        ],
+        "15": [
+          10.14,
+          2.62
+        ],
+        "20": [
+          11.36,
+          3.56
+        ],
+        "25": [
+          11.69,
+          3.51
+        ],
+        "30": [
+          11.32,
+          2.66
+        ]
+      }
+    },
+    "81_open": {
+      "case": "patterns/81_open",
+      "segments": 81,
+      "configuration": "open",
+      "reactance_ohm": null,
+      "mirror": false,
+      "gap_m": 0.01,
+      "r_ohm": 62.7141,
+      "x_ohm": -0.291009,
+      "driven_real_a": 0.015945,
+      "driven_imag_a": 7.39888e-05,
+      "parasitic_real_a": null,
+      "parasitic_imag_a": null,
+      "ratio_magnitude": null,
+      "ratio_phase_deg": null,
+      "east_dbi": 7.34,
+      "west_dbi": 7.63,
+      "east_minus_west_db": -0.29,
+      "east_field_dbi": 7.3399070000702,
+      "west_field_dbi": 7.634249819417109,
+      "accepted_w": 0.0079725,
+      "structure_loss_w": 0.0,
+      "report_bytes": 4033952,
+      "solver_s": 8.303387499996461,
+      "wall_s": 8.937848299974576,
+      "peak_dbi": 8.1,
+      "peak_elevation_deg": 26.0,
+      "peak_phi_deg": 180.0,
+      "low_angle_dbi": {
+        "5": [
+          -2.04,
+          -1.74
+        ],
+        "10": [
+          3.38,
+          3.68
+        ],
+        "15": [
+          6.02,
+          6.32
+        ],
+        "20": [
+          7.34,
+          7.63
+        ],
+        "25": [
+          7.8,
+          8.09
+        ],
+        "30": [
+          7.59,
+          7.88
+        ]
+      }
+    },
+    "81_east": {
+      "case": "patterns/81_east",
+      "segments": 81,
+      "configuration": "continuous",
+      "reactance_ohm": 0.8203932499369093,
+      "mirror": false,
+      "gap_m": null,
+      "r_ohm": 55.4379,
+      "x_ohm": 34.791,
+      "driven_real_a": 0.0129414,
+      "driven_imag_a": -0.00812158,
+      "parasitic_real_a": -0.0036695,
+      "parasitic_imag_a": 0.010946,
+      "ratio_magnitude": 0.7556056385536449,
+      "ratio_phase_deg": 140.64401366983805,
+      "east_dbi": 11.36,
+      "west_dbi": 3.38,
+      "east_minus_west_db": 7.98,
+      "east_field_dbi": 11.364645265497549,
+      "west_field_dbi": 3.38022792053279,
+      "accepted_w": 0.0064707,
+      "structure_loss_w": 0.0,
+      "report_bytes": 4034435,
+      "solver_s": 8.431677700020373,
+      "wall_s": 8.966790599981323,
+      "peak_dbi": 11.69,
+      "peak_elevation_deg": 25.0,
+      "peak_phi_deg": 0.0,
+      "low_angle_dbi": {
+        "5": [
+          2.19,
+          -5.19
+        ],
+        "10": [
+          7.58,
+          0.07
+        ],
+        "15": [
+          10.14,
+          2.44
+        ],
+        "20": [
+          11.36,
+          3.38
+        ],
+        "25": [
+          11.69,
+          3.33
+        ],
+        "30": [
+          11.32,
+          2.47
+        ]
+      }
+    },
+    "81_west": {
+      "case": "patterns/81_west",
+      "segments": 81,
+      "configuration": "continuous",
+      "reactance_ohm": -80.5956684745184,
+      "mirror": false,
+      "gap_m": null,
+      "r_ohm": 42.9341,
+      "x_ohm": 9.1856,
+      "driven_real_a": 0.022272,
+      "driven_imag_a": -0.00476502,
+      "parasitic_real_a": -0.010547,
+      "parasitic_imag_a": -0.00023049,
+      "ratio_magnitude": 0.46318518512873424,
+      "ratio_phase_deg": -166.67189754106187,
+      "east_dbi": 7.81,
+      "west_dbi": 9.92,
+      "east_minus_west_db": -2.11,
+      "east_field_dbi": 7.805754109310957,
+      "west_field_dbi": 9.920357159513689,
+      "accepted_w": 0.011136,
+      "structure_loss_w": 0.0,
+      "report_bytes": 4034435,
+      "solver_s": 8.533475200063549,
+      "wall_s": 9.108712599962018,
+      "peak_dbi": 10.22,
+      "peak_elevation_deg": 24.0,
+      "peak_phi_deg": 180.0,
+      "low_angle_dbi": {
+        "5": [
+          -1.22,
+          0.79
+        ],
+        "10": [
+          4.14,
+          6.17
+        ],
+        "15": [
+          6.65,
+          8.72
+        ],
+        "20": [
+          7.81,
+          9.92
+        ],
+        "25": [
+          8.05,
+          10.22
+        ],
+        "30": [
+          7.57,
+          9.82
+        ]
+      }
+    },
+    "81_mirror_east": {
+      "case": "patterns/81_mirror_east",
+      "segments": 81,
+      "configuration": "continuous",
+      "reactance_ohm": 0.8203932499369093,
+      "mirror": true,
+      "gap_m": null,
+      "r_ohm": 55.4379,
+      "x_ohm": 34.791,
+      "driven_real_a": 0.0129414,
+      "driven_imag_a": -0.00812158,
+      "parasitic_real_a": -0.0036695,
+      "parasitic_imag_a": 0.010946,
+      "ratio_magnitude": 0.7556056385536449,
+      "ratio_phase_deg": 140.64401366983805,
+      "east_dbi": 3.38,
+      "west_dbi": 11.36,
+      "east_minus_west_db": -7.98,
+      "east_field_dbi": 3.38022792053279,
+      "west_field_dbi": 11.364645265497549,
+      "accepted_w": 0.0064707,
+      "structure_loss_w": 0.0,
+      "report_bytes": 4034435,
+      "solver_s": 8.147131399950013,
+      "wall_s": 8.787598900031298,
+      "peak_dbi": 11.69,
+      "peak_elevation_deg": 25.0,
+      "peak_phi_deg": 180.0,
+      "low_angle_dbi": {
+        "5": [
+          -5.19,
+          2.19
+        ],
+        "10": [
+          0.07,
+          7.58
+        ],
+        "15": [
+          2.44,
+          10.14
+        ],
+        "20": [
+          3.38,
+          11.36
+        ],
+        "25": [
+          3.33,
+          11.69
+        ],
+        "30": [
+          2.47,
+          11.32
+        ]
+      }
+    },
+    "81_mirror_west": {
+      "case": "patterns/81_mirror_west",
+      "segments": 81,
+      "configuration": "continuous",
+      "reactance_ohm": -80.5956684745184,
+      "mirror": true,
+      "gap_m": null,
+      "r_ohm": 42.9341,
+      "x_ohm": 9.1856,
+      "driven_real_a": 0.022272,
+      "driven_imag_a": -0.00476502,
+      "parasitic_real_a": -0.010547,
+      "parasitic_imag_a": -0.00023049,
+      "ratio_magnitude": 0.46318518512873424,
+      "ratio_phase_deg": -166.67189754106187,
+      "east_dbi": 9.92,
+      "west_dbi": 7.81,
+      "east_minus_west_db": 2.11,
+      "east_field_dbi": 9.920357159513689,
+      "west_field_dbi": 7.805754109310957,
+      "accepted_w": 0.011136,
+      "structure_loss_w": 0.0,
+      "report_bytes": 4034435,
+      "solver_s": 8.160479199956171,
+      "wall_s": 8.679345899960026,
+      "peak_dbi": 10.22,
+      "peak_elevation_deg": 24.0,
+      "peak_phi_deg": 0.0,
+      "low_angle_dbi": {
+        "5": [
+          0.79,
+          -1.22
+        ],
+        "10": [
+          6.17,
+          4.14
+        ],
+        "15": [
+          8.72,
+          6.65
+        ],
+        "20": [
+          9.92,
+          7.81
+        ],
+        "25": [
+          10.22,
+          8.05
+        ],
+        "30": [
+          9.82,
+          7.57
+        ]
+      }
+    }
+  }
+}
