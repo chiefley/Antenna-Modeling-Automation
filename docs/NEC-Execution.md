@@ -121,6 +121,67 @@ These results provide a basis for subsequent investigations into automated resul
 
 Output parsing conventions and normalization have not yet been established.
 
+
+## Selective Output Generation
+
+Subsequent experiments demonstrated that the NEC2DXS engines can execute models without generating radiation pattern output.
+
+The following output configurations were tested:
+
+- `RP`: Calculate and report the requested radiation pattern.
+- `XQ`: Execute the model without requesting a radiation pattern.
+- `XQ` with `PT -1`: Execute the model with the segment current listing suppressed.
+
+The choice of output configuration had no effect on the calculated feedpoint impedance in the tested cases.
+
+### Performance Measurements
+
+Five interleaved runs of each configuration were performed using the original 66 ft reference dipole at 7.05 MHz.
+
+| Output configuration | Report size (bytes) | Median process time |
+| --- | ---: | ---: |
+| Full one-degree radiation pattern (RP) | 4,010,183 | 2.12 s |
+| Execution without pattern (XQ) | 13,010 | 0.131 s |
+| XQ with current listing suppressed (PT -1) | 8,930 | 0.128 s |
+
+All three configurations produced the same feedpoint impedance:
+
+    57.8923 - j49.9235 ohms
+
+Full-pattern calculations also reproduced the impedance values obtained from compact calculations at the optimized dipole lengths.
+
+Omitting radiation pattern generation reduced median process time by approximately a factor of 16.
+
+Suppressing the segment current listing provided little additional execution time improvement but further reduced report size.
+
+The smallest report was approximately 449 times smaller than the full radiation pattern report.
+
+These measurements are specific to the reference antenna, requested pattern resolution, solver, and local execution environment.
+
+### Implications
+
+NEC output requests can be adapted to the numerical quantities required by a particular investigation.
+
+For impedance-based calculations, radiation pattern generation is unnecessary.
+
+For radiation-based calculations, the requested angular coverage and resolution may potentially be limited to the quantities required by the investigation.
+
+The performance benefit of reduced angular sampling has not yet been experimentally quantified.
+
+Detailed radiation patterns and current distributions remain available when required for final evaluation, verification, or engineering analysis.
+
+### Experimental Evidence
+
+The selective-output investigation was performed as part of the dipole resonance optimization experiment.
+
+See:
+
+- [Dipole resonance reference case](../examples/dipole-resonance/README.md)
+- [NEC Optimization](NEC-Optimization.md)
+
+The preserved experiment includes the benchmark data, numerical results, and associated calculation artifacts.
+
+
 ## Ground Modeling
 
 Both free-space simulations and GN 2 Sommerfeld-ground frequency sweeps were successfully executed directly.
