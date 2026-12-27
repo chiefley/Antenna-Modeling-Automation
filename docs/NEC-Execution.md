@@ -1,0 +1,227 @@
+
+# NEC Execution
+
+## Purpose
+
+Record established knowledge about programmatic execution of the NEC calculation engines provided with 4NEC2.
+
+This document records experimental findings and known limitations. It does not prescribe a software architecture or implementation.
+
+## Installed Environment
+
+Initial investigation: 2026-12-27.
+
+- Operating system: Windows
+- 4NEC2 version: 5.9.3
+- Installation directory: `C:\4nec2`
+- Executable directory: `C:\4nec2\exe`
+
+The installation also contains example models, reference data, documentation, configuration files, and auxiliary utilities.
+
+The executables are to be used from their existing installation locations rather than copied into the project repository.
+
+## Available Calculation Engines
+
+The following 32-bit Windows console executables were successfully executed independently of the 4NEC2 graphical application.
+
+| Executable | Reported segment capacity |
+| --- | ---: |
+| nec2dxs500.exe | 500 |
+| nec2dxs1K5.exe | 1,500 |
+| nec2dxs3k0.exe | 3,000 |
+| nec2dxs5k0.exe | 5,000 |
+| nec2dxs8k0.exe | 8,000 |
+| nec2dxs11k.exe | 11,000 |
+
+All six report Build 2.7 and produced identical numerical results for the small reference model used during the investigation.
+
+The reported segment capacities have not been independently verified.
+
+The following legacy executables could not be launched on the current Windows system:
+
+- nec2d.exe
+- nec2d512.exe
+- nec2d960.exe
+- nec2d1k4.exe
+- Somnec2d.exe
+
+Windows reported these as invalid applications for the platform.
+
+No NEC-4 calculation executable was found.
+
+## Direct Headless Execution
+
+The NEC2DXS engines can be executed directly without launching 4NEC2.
+
+The engine receives two lines through standard input:
+
+1. Input model filename.
+2. Output report filename.
+
+The following example was verified using the Windows command interpreter from a working directory containing `model.nec`:
+
+    (echo model.nec&echo result.out)> filenames.txt
+    "C:\4nec2\exe\nec2dxs500.exe" < filenames.txt > console.txt
+
+The numerical calculation results are written to `result.out`.
+
+The executable banner, prompts, and console diagnostics are captured in `console.txt`.
+
+Passing input and output filenames as positional command-line arguments did not produce a report during testing.
+
+The `-h` argument did not display command-line help.
+
+## Working Directory and Dependencies
+
+The executable can be launched from its installation location while using an independent directory as its process working directory.
+
+Relative input and output filenames are resolved relative to that working directory.
+
+Free-space and Sommerfeld-ground simulations were successfully executed in temporary job directories without additional local configuration or ground data files.
+
+These simulations also succeeded with a process environment containing only `SystemRoot`.
+
+Separate working directories allow independent simulations to use identical input and output filenames without interference.
+
+## Filename Limitations
+
+Spaces in relative filenames and short absolute paths worked during testing.
+
+Tested ASCII filename and path strings of 80 characters worked. Strings of 81 characters were truncated.
+
+Short relative filenames within independent working directories are therefore preferable.
+
+Unicode filename support has not been investigated.
+
+## Input Model Requirements
+
+The calculation engines accept resolved numerical NEC input decks.
+
+An example model containing 4NEC2 symbolic expressions failed when submitted directly to the engine.
+
+A numerical model adapted from that example executed successfully.
+
+Model generation must therefore either produce resolved numerical NEC decks or employ an appropriate preprocessing mechanism.
+
+No particular model generation or preprocessing strategy has yet been selected.
+
+## Output Data
+
+The numerical output is a text report.
+
+The tested reports contained:
+
+- Complex feedpoint voltage.
+- Complex feedpoint current.
+- Complex feedpoint impedance.
+- Power budget information.
+- Far-field magnitudes and phases requested through RP cards.
+
+These results provide a basis for subsequent investigations into automated result extraction, radiation pattern analysis, and external circuit modeling.
+
+Output parsing conventions and normalization have not yet been established.
+
+## Ground Modeling
+
+Both free-space simulations and GN 2 Sommerfeld-ground frequency sweeps were successfully executed directly.
+
+The tested Sommerfeld-ground models did not require a separate invocation of Somnec2d.exe or additional job-local ground calculation files.
+
+The full range of supported ground configurations has not been investigated.
+
+## Failure Detection
+
+Process exit codes cannot be relied upon as the sole indicator of successful execution.
+
+Observed behavior:
+
+| Condition | Result |
+| --- | --- |
+| Missing input file | Exit code 0, console diagnostic, no report |
+| Invalid NEC card | Exit code 0, partial report containing `FAULTY DATA CARD LABEL` |
+| Existing output file | Output file overwritten |
+
+A reliable determination of simulation success will therefore require examination of the generated report and relevant diagnostics.
+
+The existence of an output file alone does not establish that a simulation completed successfully.
+
+A fresh output path is preferable to avoid mistaking stale results for current results.
+
+Detailed failure detection remains a subject for subsequent investigation.
+
+## Concurrent Execution
+
+Four overlapping processes were tested using `nec2dxs500.exe`.
+
+Each process performed a 12-frequency Sommerfeld-ground sweep.
+
+Each simulation used a separate working directory with identical input and output basenames.
+
+All 48 frequency results were produced successfully.
+
+Each concurrent report matched its corresponding serial reference report after timing lines were excluded.
+
+This establishes that independent solver processes can execute concurrently under the tested conditions.
+
+The following have not yet been established:
+
+- Maximum practical concurrency.
+- Memory consumption at large segment counts.
+- Parallel execution throughput.
+- Behavior with shared working directories.
+- Optimal selection among the available engines.
+
+## 4NEC2 Front-End Execution
+
+The installed documentation describes a noninteractive invocation of the 4NEC2 application:
+
+    4nec2.exe model.nec -I
+
+The option is documented with a capital letter I.
+
+The application can preprocess symbolic NEC models and invoke the calculation engine.
+
+It also manages intermediate and output files.
+
+This mode has not yet been experimentally verified because the documentation describes writes to the installation's output directory.
+
+Direct calculation engine execution does not require the 4NEC2 front end.
+
+4NEC2 remains available for interactive model inspection, visualization, and reference calculations.
+
+## Installed Reference Documentation
+
+Relevant files include:
+
+- `C:\4nec2\exe\4Nec2.rtf`
+- `C:\4nec2\exe\4nec2.bat`
+- `C:\4nec2\_GetStarted.txt`
+- `C:\4nec2\Cards.rtf`
+
+The installed batch launcher provides additional evidence of the two-filename standard input invocation mechanism.
+
+The installation also contains CHM and legacy HLP documentation.
+
+## Outstanding Questions
+
+Future investigations may include:
+
+- Comparison with reference calculations performed through 4NEC2.
+- Execution of representative loaded and multiband HF antenna models.
+- Numerical output parsing and validation.
+- Engine capacity and performance characterization.
+- Additional failure conditions and incomplete frequency sweeps.
+- Reproducibility across executable versions and machines.
+- Symbolic model preprocessing, if needed.
+
+## Provenance
+
+The findings in this document originate from the initial Codex technology discovery investigation performed on the local Windows computer on 2026-12-27.
+
+Experimentally verified behavior is distinguished from installed documentation and untested capabilities.
+
+Neither the 4NEC2 installation nor the project repository was modified during that investigation.
+
+Temporary experimental scripts, models, and reports were retained in a local scratch directory but have not been incorporated into the repository.
+
+No production software architecture or implementation has been selected as a result of this investigation.

@@ -1,7 +1,28 @@
-# Repository instructions
 
-Use the local Git working directory as the preferred location for project artifacts, including enduring engineering documentation. Agents may read repository contents, inspect Git status and diffs, and make requested filesystem changes. Staging, committing, pushing, merging, and modifying the remote repository each require explicit authorization. Leave changes uncommitted for human review. At the end of a task, report files created or modified, significant decisions, outstanding questions, and verification performed.
+# Repository Instructions
 
-Use ChatGPT project sources for initial context, repository identification and access instructions, reference material maintained outside Git, and project-specific collaboration instructions. Record enduring engineering requirements, decisions, and evidence in the repository so another agent can continue without earlier chat history.
+## Project Status
 
-Read the [repository guide](README.md) and the applicable governing documents before working. Follow the [development workflow](docs/Development-Workflow.md) and [verification strategy](docs/Verification-Strategy.md). Use each antenna project's documents as the authority for its physical requirements, geometry, assumptions, and decisions. Record material assumptions and changes to objectives or constraints explicitly. Keep shared numerical software independent of the project, operating system, and AI provider.
+Read README.md for the project objectives and current status.
+
+The project is currently in the technology discovery phase. Do not assume that a software architecture, development methodology, or technology stack has been established unless explicitly documented.
+
+## Agent Responsibilities
+
+- Perform requested investigations, experiments, and implementation tasks.
+- Distinguish verified facts, assumptions, and recommendations.
+- Avoid speculative architecture and unnecessary abstractions.
+- Do not treat experimental code as production software.
+- Do not create or modify enduring engineering documentation unless requested.
+
+## Repository Policy
+
+Use the local Git working directory for project artifacts.
+
+Agents may read repository contents, inspect Git status and diffs, and make requested filesystem changes.
+
+Staging, committing, pushing, merging, and modifying the remote repository require explicit authorization.
+
+Leave changes uncommitted for human review.
+
+Report significant findings, files created or modified, outstanding questions, and verification performed.
