@@ -8,7 +8,7 @@ This project has two principal objectives:
 1. Automate the creation of antenna models.
 2. Automate the optimization of antenna models, including antennas intended for operation on multiple bands.
 
-The project will use 4NEC2 and NEC calculation executables, initially in a native Windows environment.
+The project uses 4NEC2 for interactive inspection and standalone NEC calculation engines in a native Windows environment. NEC-5 (64-bit) is the preferred engine for new modeling runs; NEC2DXS remains available for existing examples and cross-validation. See [NEC Execution](docs/NEC-Execution.md) for installation paths and invocation details.
 
 The resulting capabilities are intended to be reusable across multiple antenna projects.
 

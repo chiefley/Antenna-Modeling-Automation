@@ -3,7 +3,7 @@
 
 ## Purpose
 
-Record established knowledge about programmatic execution of the NEC calculation engines provided with 4NEC2.
+Record established knowledge about programmatic execution of standalone NEC calculation engines, including NEC-5 and the NEC2DXS engines provided with 4NEC2.
 
 This document records experimental findings and known limitations. It does not prescribe a software architecture or implementation.
 
@@ -20,7 +20,39 @@ The installation also contains example models, reference data, documentation, co
 
 The executables are to be used from their existing installation locations rather than copied into the project repository.
 
-## Available Calculation Engines
+## Preferred Calculation Engine: NEC-5
+
+Updated 2026-12-30.
+
+For new modeling runs, prefer the 64-bit `NEC5CL_x13.exe` command-line engine (Roy Lewallen revision dated May 7, 2022). NEC2DXS remains supported for reproducing earlier experiments and cross-validating results. Record the engine and version in each example; do not assume numerically identical results across engines.
+
+### Installation location
+
+- Permanent distribution directory: `C:\NEC5CL_x13`
+- Executable: `C:\NEC5CL_x13\NEC5CL_x13_executable\NEC5CL_x13.exe`
+
+The executable at this permanent location was verified to exist on 2026-12-30. If the path does not exist, report the missing installation rather than silently substituting a solver. Keep the complete NEC-5 distribution separate from `C:\4nec2`, and do not store solver binaries in the repository.
+
+### Headless execution
+
+Unlike NEC2DXS, NEC-5 accepts the input and output filenames as positional command-line arguments. Run from a separate job working directory containing a resolved numerical input deck. Use:
+
+```powershell
+& 'C:\NEC5CL_x13\NEC5CL_x13_executable\NEC5CL_x13.exe' model.nec result.out
+```
+
+Each job should use an independent directory; NEC-5 may generate local Sommerfeld table files (e.g., `SOMMPD.NEX`). Inspect the output for expected frequency, ground model, source impedance and completion markers; do not trust the exit code alone. NEC-5 varies in report column layout and precision relative to NEC2DXS, so parsers must account for the engine.
+
+### Verified behavior and limitations
+
+- On 2026-12-30, NEC2DXS failed to launch in the chat execution environment with Windows error 623 (illegal system DLL relocation). This does not establish that NEC2DXS is broken in other execution environments.
+- The already-downloaded 64-bit NEC-5 executable ran successfully without installation changes. No download or modification of either solver was performed.
+- Verified headless Sommerfeld-ground source-impedance calculations, including numerical decks with `PT -1`, `XQ`, and distributed series inductance (`LD 2`).
+- The 66 ft reference dipole at 75 ft, 7.05 MHz, 41 segments, gave 58.10 - j53.14 ohms with NEC-5 versus 57.8923 - j49.9235 ohms with NEC2DXS. This is a useful cross-check, not proof of identical numerical behavior.
+- See [100 ft doublet with 75 ft twinlead](../examples/doublet-100ft-twinlead/README.md) for the NEC-5 multiband impedance and external lossy-line calculation example. Its experimental script uses the permanent executable path above.
+- NEC-5 pattern output, concurrency, execution performance, and general compatibility with other NEC cards remain to be characterized.
+
+## Available NEC2DXS Calculation Engines
 
 The following 32-bit Windows console executables were successfully executed independently of the 4NEC2 graphical application.
 
@@ -49,7 +81,7 @@ Windows reported these as invalid applications for the platform.
 
 No NEC-4 calculation executable was found.
 
-## Direct Headless Execution
+## NEC2DXS Direct Headless Execution
 
 The NEC2DXS engines can be executed directly without launching 4NEC2.
 
@@ -83,7 +115,7 @@ These simulations also succeeded with a process environment containing only `Sys
 
 Separate working directories allow independent simulations to use identical input and output filenames without interference.
 
-## Filename Limitations
+## NEC2DXS Filename Limitations
 
 Spaces in relative filenames and short absolute paths worked during testing.
 
@@ -277,7 +309,7 @@ Future investigations may include:
 
 ## Provenance
 
-The findings in this document originate from the initial Codex technology discovery investigation performed on the local Windows computer on 2026-12-27.
+The NEC2DXS findings in this document originate from the initial Codex technology discovery investigation performed on the local Windows computer on 2026-12-27. NEC-5 findings were added from the 2026-12-30 doublet experiment.
 
 Experimentally verified behavior is distinguished from installed documentation and untested capabilities.
 
