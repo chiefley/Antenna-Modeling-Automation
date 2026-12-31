@@ -50,7 +50,10 @@ Each job should use an independent directory; NEC-5 may generate local Sommerfel
 - Verified headless Sommerfeld-ground source-impedance calculations, including numerical decks with `PT -1`, `XQ`, and distributed series inductance (`LD 2`).
 - The 66 ft reference dipole at 75 ft, 7.05 MHz, 41 segments, gave 58.10 - j53.14 ohms with NEC-5 versus 57.8923 - j49.9235 ohms with NEC2DXS. This is a useful cross-check, not proof of identical numerical behavior.
 - See [100 ft doublet with 75 ft twinlead](../examples/doublet-100ft-twinlead/README.md) for the NEC-5 multiband impedance and external lossy-line calculation example. Its experimental script uses the permanent executable path above.
-- NEC-5 pattern output, concurrency, execution performance, and general compatibility with other NEC cards remain to be characterized.
+- NEC-5 x13 produced 41 wire-current rows on the reference dipole and reported its feedpoint impedance as 58.100 − j53.136 Ω at 7.05 MHz. Two concurrent jobs in separate directories produced a 4-sample selected-angle pattern and a 32,760-sample full pattern.
+- At theta 60° and phi 0°, both jobs reported 7.64 dBi. The selected calculation at 100 m reported an E(phi) magnitude of 0.0127724 V/m at −87.31°, consistent with the full calculation's zero-range convention after applying the printed propagation factor.
+- An FR sweep calculated 7.05 and 7.15 MHz with four pattern samples at each frequency. A second RP card added one sample at 7.15 MHz. NEC2DXS Build 2.7 also launched successfully in this session and reproduced the reference dipole impedance.
+- The [NEC Python tools](NEC-Tools.md) document the verified formats and include reproducible live tests. Solver capacity, performance across models, and specialized NEC outputs remain open.
 
 ## Available NEC2DXS Calculation Engines
 
@@ -151,7 +154,7 @@ The tested reports contained:
 
 These results provide a basis for subsequent investigations into automated result extraction, radiation pattern analysis, and external circuit modeling.
 
-Output parsing conventions and normalization have not yet been established.
+See [NEC Python tools](NEC-Tools.md) for the verified report conventions and normalization.
 
 
 ## Selective Output Generation
