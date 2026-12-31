@@ -1,0 +1,618 @@
+1
+ x13
+
+
+
+                                ***********************************************
+                                *                                             *
+                                *  NUMERICAL ELECTROMAGNETICS CODE (NEC-5)    *
+                                *                                             *
+                                ***********************************************
+
+
+
+
+                      **********************************************************
+
+                          126 ft total, 100 ft horizontal, 13 ft drops                                 
+                                                                                                       
+
+                      **********************************************************
+
+
+
+
+
+                                 - - - STRUCTURE SPECIFICATION - - -
+
+                                     COORDINATES MUST BE INPUT IN
+                                     METERS OR BE SCALED TO METERS
+                                     BEFORE STRUCTURE INPUT IS ENDED
+
+ Model definition commands:
+
+ GW    1   161  0.00000E+00 -1.52400E+01  2.28600E+01  0.00000E+00  1.52400E+01  2.28600E+01  1.27768E-03
+ GW    2    21  0.00000E+00 -1.52400E+01  2.28600E+01  0.00000E+00 -1.52400E+01  1.88976E+01  1.27768E-03
+ GW    3    21  0.00000E+00  1.52400E+01  2.28600E+01  0.00000E+00  1.52400E+01  1.88976E+01  1.27768E-03
+ GE    1    0
+
+   GROUND PLANE SPECIFIED.
+
+   WHERE WIRE ENDS TOUCH GROUND, CURRENT WILL BE INTERPOLATED TO IMAGE IN GROUND PLANE.
+
+
+ Number of nodes :   204
+ Number of wire elements :   203
+ Number of patch elements:     0
+ Number unknowns:   202
+
+
+
+
+ ***** INPUT LINE  1  GN   2    0    0    0  1.30000E+01  5.00000E-03  0.00000E+00  0.00000E+00  0.00000E+00  0.00000E+00
+ ***** INPUT LINE  2  LD   2    0    0    0  0.00000E+00  4.58352E-08  0.00000E+00  0.00000E+00  0.00000E+00  0.00000E+00
+ ***** INPUT LINE  3  EX   0    1   81    0  1.00000E+00  0.00000E+00  0.00000E+00  0.00000E+00  0.00000E+00  0.00000E+00
+ ***** INPUT LINE  4  FR   0    1    0    0  3.55000E+00  0.00000E+00  0.00000E+00  0.00000E+00  0.00000E+00  0.00000E+00
+ ***** INPUT LINE  5  PT  -1    0    0    0  0.00000E+00  0.00000E+00  0.00000E+00  0.00000E+00  0.00000E+00  0.00000E+00
+ ***** INPUT LINE  6  XQ   0    0    0    0  0.00000E+00  0.00000E+00  0.00000E+00  0.00000E+00  0.00000E+00  0.00000E+00
+
+
+
+
+                                 - - - - - - FREQUENCY - - - - - -
+
+                                    FREQUENCY= 3.5500E+00 MHZ
+                                    WAVELENGTH= 8.4451E+01 METERS
+
+
+
+                                  - - - ANTENNA ENVIRONMENT - - -
+
+
+ GMPINO: Unable to open file SOMMPD.NEX                              
+ Will compute Sommerfeld-ground tables
+                                        FINITE GROUND.  SOMMERFELD SOLUTION
+                                        RELATIVE DIELECTRIC CONST.= 13.000
+                                        CONDUCTIVITY= 5.000E-03 MHOS/METER
+                                        COMPLEX DIELECTRIC CONSTANT= 1.30000E+01-2.53183E+01
+
+
+
+                               - - - STRUCTURE IMPEDANCE LOADING - - -
+
+
+       LOCATION          RESISTANCE   INDUCTANCE  CAPACITANCE       IMPEDANCE (OHMS)     CONDUCTIVITY    TYPE
+    ITAG FROM THRU          OHMS        HENRYS       FARADS        REAL      IMAGINARY    MHOS/METER
+
+            1  203                   4.5835E-08                                                        SERIES (PER METER) 
+ALLOCATE CM:          40804
+
+
+
+                                - - - MATRIX TIMING - - -
+
+                        FILL=    0.297 SEC.,  FACTOR=    0.000 SEC.
+
+
+
+                                          - - - ANTENNA INPUT PARAMETERS - - -
+
+   TAG   SEG.    VOLTAGE (VOLTS)         CURRENT (AMPS)         IMPEDANCE (OHMS)        ADMITTANCE (MHOS)      POWER
+   NO.   NO.    REAL        IMAG.       REAL        IMAG.       REAL        IMAG.       REAL        IMAG.     (WATTS)
+   1    81 1  1.0000E+00  0.0000E+00  4.0908E-03  6.8030E-03  6.4917E+01 -1.0796E+02  4.0908E-03  6.8030E-03  2.0454E-03
+
+
+
+                                        - - - POWER BUDGET - - -
+
+                                           INPUT POWER   = 2.0454E-03 WATTS
+                                           RADIATED POWER= 2.0454E-03 WATTS
+                                           WIRE LOSS     = 5.4677E-22 WATTS
+                                           EFFICIENCY    = 100.00 PERCENT
+
+
+
+
+ ***** INPUT LINE  7  FR   0    1    0    0  5.35700E+00  0.00000E+00  0.00000E+00  0.00000E+00  0.00000E+00  0.00000E+00
+ ***** INPUT LINE  8  XQ   0    0    0    0  0.00000E+00  0.00000E+00  0.00000E+00  0.00000E+00  0.00000E+00  0.00000E+00
+
+
+
+
+                                 - - - - - - FREQUENCY - - - - - -
+
+                                    FREQUENCY= 5.3570E+00 MHZ
+                                    WAVELENGTH= 5.5964E+01 METERS
+
+
+
+                                  - - - ANTENNA ENVIRONMENT - - -
+
+
+Sommerfeld integral tables written in previous run:
+Potentials: 11 12 13 14 15 21 23 31 33
+E and H:
+
+ GMPINO: Unable to open file SOMMPD1.NEX                             
+ Will compute Sommerfeld-ground tables
+                                        FINITE GROUND.  SOMMERFELD SOLUTION
+                                        RELATIVE DIELECTRIC CONST.= 13.000
+                                        CONDUCTIVITY= 5.000E-03 MHOS/METER
+                                        COMPLEX DIELECTRIC CONSTANT= 1.30000E+01-1.67781E+01
+
+
+
+                               - - - STRUCTURE IMPEDANCE LOADING - - -
+
+
+       LOCATION          RESISTANCE   INDUCTANCE  CAPACITANCE       IMPEDANCE (OHMS)     CONDUCTIVITY    TYPE
+    ITAG FROM THRU          OHMS        HENRYS       FARADS        REAL      IMAGINARY    MHOS/METER
+
+            1  203                   4.5835E-08                                                        SERIES (PER METER) 
+
+
+
+                                - - - MATRIX TIMING - - -
+
+                        FILL=    0.266 SEC.,  FACTOR=    0.000 SEC.
+
+
+
+                                          - - - ANTENNA INPUT PARAMETERS - - -
+
+   TAG   SEG.    VOLTAGE (VOLTS)         CURRENT (AMPS)         IMPEDANCE (OHMS)        ADMITTANCE (MHOS)      POWER
+   NO.   NO.    REAL        IMAG.       REAL        IMAG.       REAL        IMAG.       REAL        IMAG.     (WATTS)
+   1    81 1  1.0000E+00  0.0000E+00  4.1208E-04 -1.1493E-03  2.7644E+02  7.7099E+02  4.1208E-04 -1.1493E-03  2.0604E-04
+
+
+
+                                        - - - POWER BUDGET - - -
+
+                                           INPUT POWER   = 2.0604E-04 WATTS
+                                           RADIATED POWER= 2.0604E-04 WATTS
+                                           WIRE LOSS     = 1.6601E-22 WATTS
+                                           EFFICIENCY    = 100.00 PERCENT
+
+
+
+
+ ***** INPUT LINE  9  FR   0    1    0    0  7.05000E+00  0.00000E+00  0.00000E+00  0.00000E+00  0.00000E+00  0.00000E+00
+ ***** INPUT LINE 10  XQ   0    0    0    0  0.00000E+00  0.00000E+00  0.00000E+00  0.00000E+00  0.00000E+00  0.00000E+00
+
+
+
+
+                                 - - - - - - FREQUENCY - - - - - -
+
+                                    FREQUENCY= 7.0500E+00 MHZ
+                                    WAVELENGTH= 4.2525E+01 METERS
+
+
+
+                                  - - - ANTENNA ENVIRONMENT - - -
+
+
+Sommerfeld integral tables written in previous run:
+Potentials: 11 12 13 14 15 21 23 31 33
+E and H:
+
+ GMPINO: Unable to open file SOMMPD2.NEX                             
+ Will compute Sommerfeld-ground tables
+                                        FINITE GROUND.  SOMMERFELD SOLUTION
+                                        RELATIVE DIELECTRIC CONST.= 13.000
+                                        CONDUCTIVITY= 5.000E-03 MHOS/METER
+                                        COMPLEX DIELECTRIC CONSTANT= 1.30000E+01-1.27489E+01
+
+
+
+                               - - - STRUCTURE IMPEDANCE LOADING - - -
+
+
+       LOCATION          RESISTANCE   INDUCTANCE  CAPACITANCE       IMPEDANCE (OHMS)     CONDUCTIVITY    TYPE
+    ITAG FROM THRU          OHMS        HENRYS       FARADS        REAL      IMAGINARY    MHOS/METER
+
+            1  203                   4.5835E-08                                                        SERIES (PER METER) 
+
+
+
+                                - - - MATRIX TIMING - - -
+
+                        FILL=    0.281 SEC.,  FACTOR=    0.000 SEC.
+
+
+
+                                          - - - ANTENNA INPUT PARAMETERS - - -
+
+   TAG   SEG.    VOLTAGE (VOLTS)         CURRENT (AMPS)         IMPEDANCE (OHMS)        ADMITTANCE (MHOS)      POWER
+   NO.   NO.    REAL        IMAG.       REAL        IMAG.       REAL        IMAG.       REAL        IMAG.     (WATTS)
+   1    81 1  1.0000E+00  0.0000E+00  1.5213E-04 -1.4220E-04  3.5083E+03  3.2792E+03  1.5213E-04 -1.4220E-04  7.6064E-05
+
+
+
+                                        - - - POWER BUDGET - - -
+
+                                           INPUT POWER   = 7.6064E-05 WATTS
+                                           RADIATED POWER= 7.6064E-05 WATTS
+                                           WIRE LOSS     =-1.3810E-23 WATTS
+                                           EFFICIENCY    = 100.00 PERCENT
+
+
+
+
+ ***** INPUT LINE 11  FR   0    1    0    0  1.01200E+01  0.00000E+00  0.00000E+00  0.00000E+00  0.00000E+00  0.00000E+00
+ ***** INPUT LINE 12  XQ   0    0    0    0  0.00000E+00  0.00000E+00  0.00000E+00  0.00000E+00  0.00000E+00  0.00000E+00
+
+
+
+
+                                 - - - - - - FREQUENCY - - - - - -
+
+                                    FREQUENCY= 1.0120E+01 MHZ
+                                    WAVELENGTH= 2.9625E+01 METERS
+
+
+
+                                  - - - ANTENNA ENVIRONMENT - - -
+
+
+Sommerfeld integral tables written in previous run:
+Potentials: 11 12 13 14 15 21 23 31 33
+E and H:
+
+ GMPINO: Unable to open file SOMMPD3.NEX                             
+ Will compute Sommerfeld-ground tables
+                                        FINITE GROUND.  SOMMERFELD SOLUTION
+                                        RELATIVE DIELECTRIC CONST.= 13.000
+                                        CONDUCTIVITY= 5.000E-03 MHOS/METER
+                                        COMPLEX DIELECTRIC CONSTANT= 1.30000E+01-8.88143E+00
+
+
+
+                               - - - STRUCTURE IMPEDANCE LOADING - - -
+
+
+       LOCATION          RESISTANCE   INDUCTANCE  CAPACITANCE       IMPEDANCE (OHMS)     CONDUCTIVITY    TYPE
+    ITAG FROM THRU          OHMS        HENRYS       FARADS        REAL      IMAGINARY    MHOS/METER
+
+            1  203                   4.5835E-08                                                        SERIES (PER METER) 
+
+
+
+                                - - - MATRIX TIMING - - -
+
+                        FILL=    0.312 SEC.,  FACTOR=    0.000 SEC.
+
+
+
+                                          - - - ANTENNA INPUT PARAMETERS - - -
+
+   TAG   SEG.    VOLTAGE (VOLTS)         CURRENT (AMPS)         IMPEDANCE (OHMS)        ADMITTANCE (MHOS)      POWER
+   NO.   NO.    REAL        IMAG.       REAL        IMAG.       REAL        IMAG.       REAL        IMAG.     (WATTS)
+   1    81 1  1.0000E+00  0.0000E+00  2.0062E-04  1.5474E-03  8.2398E+01 -6.3555E+02  2.0062E-04  1.5474E-03  1.0031E-04
+
+
+
+                                        - - - POWER BUDGET - - -
+
+                                           INPUT POWER   = 1.0031E-04 WATTS
+                                           RADIATED POWER= 1.0031E-04 WATTS
+                                           WIRE LOSS     = 3.5482E-23 WATTS
+                                           EFFICIENCY    = 100.00 PERCENT
+
+
+
+
+ ***** INPUT LINE 13  FR   0    1    0    0  1.40500E+01  0.00000E+00  0.00000E+00  0.00000E+00  0.00000E+00  0.00000E+00
+ ***** INPUT LINE 14  XQ   0    0    0    0  0.00000E+00  0.00000E+00  0.00000E+00  0.00000E+00  0.00000E+00  0.00000E+00
+
+
+
+
+                                 - - - - - - FREQUENCY - - - - - -
+
+                                    FREQUENCY= 1.4050E+01 MHZ
+                                    WAVELENGTH= 2.1338E+01 METERS
+
+
+
+                                  - - - ANTENNA ENVIRONMENT - - -
+
+
+Sommerfeld integral tables written in previous run:
+Potentials: 11 12 13 14 15 31 33 21 23
+E and H:
+
+ GMPINO: Unable to open file SOMMPD4.NEX                             
+ Will compute Sommerfeld-ground tables
+                                        FINITE GROUND.  SOMMERFELD SOLUTION
+                                        RELATIVE DIELECTRIC CONST.= 13.000
+                                        CONDUCTIVITY= 5.000E-03 MHOS/METER
+                                        COMPLEX DIELECTRIC CONSTANT= 1.30000E+01-6.39716E+00
+
+
+
+                               - - - STRUCTURE IMPEDANCE LOADING - - -
+
+
+       LOCATION          RESISTANCE   INDUCTANCE  CAPACITANCE       IMPEDANCE (OHMS)     CONDUCTIVITY    TYPE
+    ITAG FROM THRU          OHMS        HENRYS       FARADS        REAL      IMAGINARY    MHOS/METER
+
+            1  203                   4.5835E-08                                                        SERIES (PER METER) 
+
+
+
+                                - - - MATRIX TIMING - - -
+
+                        FILL=    0.188 SEC.,  FACTOR=    0.000 SEC.
+
+
+
+                                          - - - ANTENNA INPUT PARAMETERS - - -
+
+   TAG   SEG.    VOLTAGE (VOLTS)         CURRENT (AMPS)         IMPEDANCE (OHMS)        ADMITTANCE (MHOS)      POWER
+   NO.   NO.    REAL        IMAG.       REAL        IMAG.       REAL        IMAG.       REAL        IMAG.     (WATTS)
+   1    81 1  1.0000E+00  0.0000E+00  2.7563E-04 -4.6770E-04  9.3525E+02  1.5870E+03  2.7563E-04 -4.6770E-04  1.3782E-04
+
+
+
+                                        - - - POWER BUDGET - - -
+
+                                           INPUT POWER   = 1.3782E-04 WATTS
+                                           RADIATED POWER= 1.3782E-04 WATTS
+                                           WIRE LOSS     = 5.8833E-23 WATTS
+                                           EFFICIENCY    = 100.00 PERCENT
+
+
+
+
+ ***** INPUT LINE 15  FR   0    1    0    0  1.80800E+01  0.00000E+00  0.00000E+00  0.00000E+00  0.00000E+00  0.00000E+00
+ ***** INPUT LINE 16  XQ   0    0    0    0  0.00000E+00  0.00000E+00  0.00000E+00  0.00000E+00  0.00000E+00  0.00000E+00
+
+
+
+
+                                 - - - - - - FREQUENCY - - - - - -
+
+                                    FREQUENCY= 1.8080E+01 MHZ
+                                    WAVELENGTH= 1.6582E+01 METERS
+
+
+
+                                  - - - ANTENNA ENVIRONMENT - - -
+
+
+Sommerfeld integral tables written in previous run:
+Potentials: 11 12 13 14 15
+E and H:
+
+ GMPINO: Unable to open file SOMMPD5.NEX                             
+ Will compute Sommerfeld-ground tables
+                                        FINITE GROUND.  SOMMERFELD SOLUTION
+                                        RELATIVE DIELECTRIC CONST.= 13.000
+                                        CONDUCTIVITY= 5.000E-03 MHOS/METER
+                                        COMPLEX DIELECTRIC CONSTANT= 1.30000E+01-4.97124E+00
+
+
+
+                               - - - STRUCTURE IMPEDANCE LOADING - - -
+
+
+       LOCATION          RESISTANCE   INDUCTANCE  CAPACITANCE       IMPEDANCE (OHMS)     CONDUCTIVITY    TYPE
+    ITAG FROM THRU          OHMS        HENRYS       FARADS        REAL      IMAGINARY    MHOS/METER
+
+            1  203                   4.5835E-08                                                        SERIES (PER METER) 
+
+
+
+                                - - - MATRIX TIMING - - -
+
+                        FILL=    0.141 SEC.,  FACTOR=    0.000 SEC.
+
+
+
+                                          - - - ANTENNA INPUT PARAMETERS - - -
+
+   TAG   SEG.    VOLTAGE (VOLTS)         CURRENT (AMPS)         IMPEDANCE (OHMS)        ADMITTANCE (MHOS)      POWER
+   NO.   NO.    REAL        IMAG.       REAL        IMAG.       REAL        IMAG.       REAL        IMAG.     (WATTS)
+   1    81 1  1.0000E+00  0.0000E+00  3.3533E-04  1.8553E-03  9.4336E+01 -5.2194E+02  3.3533E-04  1.8553E-03  1.6766E-04
+
+
+
+                                        - - - POWER BUDGET - - -
+
+                                           INPUT POWER   = 1.6766E-04 WATTS
+                                           RADIATED POWER= 1.6766E-04 WATTS
+                                           WIRE LOSS     = 2.0307E-22 WATTS
+                                           EFFICIENCY    = 100.00 PERCENT
+
+
+
+
+ ***** INPUT LINE 17  FR   0    1    0    0  2.10500E+01  0.00000E+00  0.00000E+00  0.00000E+00  0.00000E+00  0.00000E+00
+ ***** INPUT LINE 18  XQ   0    0    0    0  0.00000E+00  0.00000E+00  0.00000E+00  0.00000E+00  0.00000E+00  0.00000E+00
+
+
+
+
+                                 - - - - - - FREQUENCY - - - - - -
+
+                                    FREQUENCY= 2.1050E+01 MHZ
+                                    WAVELENGTH= 1.4242E+01 METERS
+
+
+
+                                  - - - ANTENNA ENVIRONMENT - - -
+
+
+Sommerfeld integral tables written in previous run:
+Potentials: 11 12 13 14 15
+E and H:
+
+ GMPINO: Unable to open file SOMMPD6.NEX                             
+ Will compute Sommerfeld-ground tables
+                                        FINITE GROUND.  SOMMERFELD SOLUTION
+                                        RELATIVE DIELECTRIC CONST.= 13.000
+                                        CONDUCTIVITY= 5.000E-03 MHOS/METER
+                                        COMPLEX DIELECTRIC CONSTANT= 1.30000E+01-4.26984E+00
+
+
+
+                               - - - STRUCTURE IMPEDANCE LOADING - - -
+
+
+       LOCATION          RESISTANCE   INDUCTANCE  CAPACITANCE       IMPEDANCE (OHMS)     CONDUCTIVITY    TYPE
+    ITAG FROM THRU          OHMS        HENRYS       FARADS        REAL      IMAGINARY    MHOS/METER
+
+            1  203                   4.5835E-08                                                        SERIES (PER METER) 
+
+
+
+                                - - - MATRIX TIMING - - -
+
+                        FILL=    0.125 SEC.,  FACTOR=    0.000 SEC.
+
+
+
+                                          - - - ANTENNA INPUT PARAMETERS - - -
+
+   TAG   SEG.    VOLTAGE (VOLTS)         CURRENT (AMPS)         IMPEDANCE (OHMS)        ADMITTANCE (MHOS)      POWER
+   NO.   NO.    REAL        IMAG.       REAL        IMAG.       REAL        IMAG.       REAL        IMAG.     (WATTS)
+   1    81 1  1.0000E+00  0.0000E+00  4.8838E-04 -1.0312E-03  3.7510E+02  7.9206E+02  4.8838E-04 -1.0312E-03  2.4419E-04
+
+
+
+                                        - - - POWER BUDGET - - -
+
+                                           INPUT POWER   = 2.4419E-04 WATTS
+                                           RADIATED POWER= 2.4419E-04 WATTS
+                                           WIRE LOSS     = 1.6699E-22 WATTS
+                                           EFFICIENCY    = 100.00 PERCENT
+
+
+
+
+ ***** INPUT LINE 19  FR   0    1    0    0  2.49200E+01  0.00000E+00  0.00000E+00  0.00000E+00  0.00000E+00  0.00000E+00
+ ***** INPUT LINE 20  XQ   0    0    0    0  0.00000E+00  0.00000E+00  0.00000E+00  0.00000E+00  0.00000E+00  0.00000E+00
+
+
+
+
+                                 - - - - - - FREQUENCY - - - - - -
+
+                                    FREQUENCY= 2.4920E+01 MHZ
+                                    WAVELENGTH= 1.2030E+01 METERS
+
+
+
+                                  - - - ANTENNA ENVIRONMENT - - -
+
+
+Sommerfeld integral tables written in previous run:
+Potentials: 11 12 13 14 15
+E and H:
+
+ GMPINO: Unable to open file SOMMPD7.NEX                             
+ Will compute Sommerfeld-ground tables
+                                        FINITE GROUND.  SOMMERFELD SOLUTION
+                                        RELATIVE DIELECTRIC CONST.= 13.000
+                                        CONDUCTIVITY= 5.000E-03 MHOS/METER
+                                        COMPLEX DIELECTRIC CONSTANT= 1.30000E+01-3.60674E+00
+
+
+
+                               - - - STRUCTURE IMPEDANCE LOADING - - -
+
+
+       LOCATION          RESISTANCE   INDUCTANCE  CAPACITANCE       IMPEDANCE (OHMS)     CONDUCTIVITY    TYPE
+    ITAG FROM THRU          OHMS        HENRYS       FARADS        REAL      IMAGINARY    MHOS/METER
+
+            1  203                   4.5835E-08                                                        SERIES (PER METER) 
+
+
+
+                                - - - MATRIX TIMING - - -
+
+                        FILL=    0.078 SEC.,  FACTOR=    0.016 SEC.
+
+
+
+                                          - - - ANTENNA INPUT PARAMETERS - - -
+
+   TAG   SEG.    VOLTAGE (VOLTS)         CURRENT (AMPS)         IMPEDANCE (OHMS)        ADMITTANCE (MHOS)      POWER
+   NO.   NO.    REAL        IMAG.       REAL        IMAG.       REAL        IMAG.       REAL        IMAG.     (WATTS)
+   1    81 1  1.0000E+00  0.0000E+00  3.5956E-04  9.9027E-04  3.2396E+02 -8.9220E+02  3.5956E-04  9.9027E-04  1.7978E-04
+
+
+
+                                        - - - POWER BUDGET - - -
+
+                                           INPUT POWER   = 1.7978E-04 WATTS
+                                           RADIATED POWER= 1.7978E-04 WATTS
+                                           WIRE LOSS     = 1.2780E-22 WATTS
+                                           EFFICIENCY    = 100.00 PERCENT
+
+
+
+
+ ***** INPUT LINE 21  FR   0    1    0    0  2.80500E+01  0.00000E+00  0.00000E+00  0.00000E+00  0.00000E+00  0.00000E+00
+ ***** INPUT LINE 22  XQ   0    0    0    0  0.00000E+00  0.00000E+00  0.00000E+00  0.00000E+00  0.00000E+00  0.00000E+00
+
+
+
+
+                                 - - - - - - FREQUENCY - - - - - -
+
+                                    FREQUENCY= 2.8050E+01 MHZ
+                                    WAVELENGTH= 1.0688E+01 METERS
+
+
+
+                                  - - - ANTENNA ENVIRONMENT - - -
+
+
+ GMPINO: Unable to open file SOMMPD8.NEX                             
+ Will compute Sommerfeld-ground tables
+                                        FINITE GROUND.  SOMMERFELD SOLUTION
+                                        RELATIVE DIELECTRIC CONST.= 13.000
+                                        CONDUCTIVITY= 5.000E-03 MHOS/METER
+                                        COMPLEX DIELECTRIC CONSTANT= 1.30000E+01-3.20428E+00
+
+
+
+                               - - - STRUCTURE IMPEDANCE LOADING - - -
+
+
+       LOCATION          RESISTANCE   INDUCTANCE  CAPACITANCE       IMPEDANCE (OHMS)     CONDUCTIVITY    TYPE
+    ITAG FROM THRU          OHMS        HENRYS       FARADS        REAL      IMAGINARY    MHOS/METER
+
+            1  203                   4.5835E-08                                                        SERIES (PER METER) 
+
+
+
+                                - - - MATRIX TIMING - - -
+
+                        FILL=    0.078 SEC.,  FACTOR=    0.000 SEC.
+
+
+
+                                          - - - ANTENNA INPUT PARAMETERS - - -
+
+   TAG   SEG.    VOLTAGE (VOLTS)         CURRENT (AMPS)         IMPEDANCE (OHMS)        ADMITTANCE (MHOS)      POWER
+   NO.   NO.    REAL        IMAG.       REAL        IMAG.       REAL        IMAG.       REAL        IMAG.     (WATTS)
+   1    81 1  1.0000E+00  0.0000E+00  1.6458E-03 -1.7610E-03  2.8327E+02  3.0312E+02  1.6458E-03 -1.7610E-03  8.2288E-04
+
+
+
+                                        - - - POWER BUDGET - - -
+
+                                           INPUT POWER   = 8.2288E-04 WATTS
+                                           RADIATED POWER= 8.2288E-04 WATTS
+                                           WIRE LOSS     =-4.3675E-22 WATTS
+                                           EFFICIENCY    = 100.00 PERCENT
+
+
+
+
+ ***** INPUT LINE 23  EN   0    0    0    0  0.00000E+00  0.00000E+00  0.00000E+00  0.00000E+00  0.00000E+00  0.00000E+00
+
+ RUN TIME =     1.828
