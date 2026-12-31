@@ -24,7 +24,7 @@ The generated NEC input deck is a resolved representation of the antenna design 
 
 Significant simulation results should retain the parameters and assumptions from which the numerical model was generated.
 
-No permanent programming language, parameter representation, or model generation architecture has been selected.
+The [NEC model generation tools](NEC-Model-Tools.md) implement these steps in Python for straight-wire models. The reference experiment below records its original parameters and solver results.
 
 ## Symbolic Representation
 
@@ -193,7 +193,7 @@ Individual elevation and azimuth cuts were extracted from these samples.
 
 The peak reported gain is the maximum on the sampled angular grid, not necessarily the exact continuous-pattern maximum.
 
-No permanent result representation or output parser architecture has been selected.
+The [NEC Python tools](NEC-Tools.md) provide reusable extraction for both archived and newly calculated reports.
 
 ## Electrical Quantities and Normalization
 
