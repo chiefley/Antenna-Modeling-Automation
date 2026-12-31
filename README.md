@@ -16,6 +16,8 @@ The [RF circuit tools](docs/RF-Circuit-Tools.md) model feedline impedance, loss,
 
 The [numerical optimization tools](docs/Optimization-Tools.md) provide candidate sweeps, scalar searches, and sampled search-region detection.
 
+The [radiation-pattern tools](docs/Radiation-Pattern-Tools.md) analyze NEC gain, directional cuts, pattern differences, and upward space-wave power.
+
 ## Current Status
 
 The project is in the technology discovery phase.
