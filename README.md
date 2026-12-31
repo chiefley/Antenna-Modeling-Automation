@@ -14,6 +14,8 @@ The [NEC Python tools](docs/NEC-Tools.md) run resolved decks and extract numeric
 
 The [RF circuit tools](docs/RF-Circuit-Tools.md) model feedline impedance, loss, and ideal transformer terminal quantities.
 
+The [numerical optimization tools](docs/Optimization-Tools.md) provide candidate sweeps, scalar searches, and sampled search-region detection.
+
 ## Current Status
 
 The project is in the technology discovery phase.

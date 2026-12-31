@@ -10,7 +10,7 @@ This document complements:
 - [NEC Execution](NEC-Execution.md)
 - [NEC Model Generation](NEC-Model-Generation.md)
 
-No permanent optimization architecture, numerical library, or programming language has been selected.
+The [numerical optimization tools](Optimization-Tools.md) provide reusable Python sweeps, bracketed scalar searches, and candidate region detection. The results below document the original experiments.
 
 ## Optimization Process
 
@@ -280,7 +280,7 @@ This creates the possibility of parallel evaluation of candidate designs during:
 
 Parallel optimization throughput, scheduling strategies, and resource consumption for realistic antenna models have not yet been investigated.
 
-No parallel execution architecture has been selected.
+The numerical toolkit supports bounded thread-based candidate evaluation. Solver jobs retain the working-directory isolation and timeouts provided by NEC execution.
 
 ## Resonance and Radiation Performance
 
