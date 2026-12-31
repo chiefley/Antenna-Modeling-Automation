@@ -12,6 +12,8 @@ The project uses 4NEC2 for interactive inspection and standalone NEC calculation
 
 The [NEC Python tools](docs/NEC-Tools.md) run resolved decks and extract numerical results from new or archived reports. Use the [NEC model generation tools](docs/NEC-Model-Tools.md) to build numerical wire decks in Python.
 
+The [RF circuit tools](docs/RF-Circuit-Tools.md) model feedline impedance, loss, and ideal transformer terminal quantities.
+
 ## Current Status
 
 The project is in the technology discovery phase.
