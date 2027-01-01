@@ -1,0 +1,250 @@
+1
+ x13
+
+
+
+                                ***********************************************
+                                *                                             *
+                                *  NUMERICAL ELECTROMAGNETICS CODE (NEC-5)    *
+                                *                                             *
+                                ***********************************************
+
+
+
+
+                      **********************************************************
+
+                          80/40/20 m, six-inch stack, 133.75/68.9375/34.5625 ft                        
+                          SI geometry: x east, y north, z up; FR in MHz                                
+                                                                                                       
+
+                      **********************************************************
+
+
+
+
+
+                                 - - - STRUCTURE SPECIFICATION - - -
+
+                                     COORDINATES MUST BE INPUT IN
+                                     METERS OR BE SCALED TO METERS
+                                     BEFORE STRUCTURE INPUT IS ENDED
+
+ Model definition commands:
+
+ GW    1   265  0.00000E+00 -2.01930E+01  2.28600E+01  0.00000E+00  2.01930E+01  2.28600E+01  1.00000E-03
+ GW    2   135  0.00000E+00 -1.02870E+01  2.27076E+01  0.00000E+00  1.02870E+01  2.27076E+01  1.00000E-03
+ GW    3    67  0.00000E+00 -5.10540E+00  2.25552E+01  0.00000E+00  5.10540E+00  2.25552E+01  1.00000E-03
+ GW    4     1  0.00000E+00 -2.01930E+01  2.28600E+01  0.00000E+00 -2.03835E+01  2.28600E+01  1.00000E-03
+ GW    5     1  0.00000E+00  2.01930E+01  2.28600E+01  0.00000E+00  2.03835E+01  2.28600E+01  1.00000E-03
+ GW    6     1  0.00000E+00 -1.02870E+01  2.27076E+01  0.00000E+00 -1.05061E+01  2.27076E+01  1.00000E-03
+ GW    7     1  0.00000E+00  1.02870E+01  2.27076E+01  0.00000E+00  1.05061E+01  2.27076E+01  1.00000E-03
+ GW    8     1  0.00000E+00 -5.10540E+00  2.25552E+01  0.00000E+00 -5.26732E+00  2.25552E+01  1.00000E-03
+ GW    9     1  0.00000E+00  5.10540E+00  2.25552E+01  0.00000E+00  5.26732E+00  2.25552E+01  1.00000E-03
+ GE    1    0
+
+   GROUND PLANE SPECIFIED.
+
+   WHERE WIRE ENDS TOUCH GROUND, CURRENT WILL BE INTERPOLATED TO IMAGE IN GROUND PLANE.
+
+
+ Number of nodes :   476
+ Number of wire elements :   473
+ Number of patch elements:     0
+ Number unknowns:   470
+
+
+
+
+ ***** INPUT LINE  1  GN   2    0    0    0  1.70000E+01  7.00000E-03  0.00000E+00  0.00000E+00  0.00000E+00  0.00000E+00
+ ***** INPUT LINE  2  EX   0    1  133    0  1.00000E+00  0.00000E+00  0.00000E+00  0.00000E+00  0.00000E+00  0.00000E+00
+ ***** INPUT LINE  3  EX   0    2   68    0  1.00000E+00  0.00000E+00  0.00000E+00  0.00000E+00  0.00000E+00  0.00000E+00
+ ***** INPUT LINE  4  EX   0    3   34    0  1.00000E+00  0.00000E+00  0.00000E+00  0.00000E+00  0.00000E+00  0.00000E+00
+ ***** INPUT LINE  5  PT  -1    0    0    0  0.00000E+00  0.00000E+00  0.00000E+00  0.00000E+00  0.00000E+00  0.00000E+00
+ ***** INPUT LINE  6  FR   0    1    0    0  3.55000E+00  0.00000E+00  0.00000E+00  0.00000E+00  0.00000E+00  0.00000E+00
+ ***** INPUT LINE  7  XQ   0    0    0    0  0.00000E+00  0.00000E+00  0.00000E+00  0.00000E+00  0.00000E+00  0.00000E+00
+
+
+
+
+                                 - - - - - - FREQUENCY - - - - - -
+
+                                    FREQUENCY= 3.5500E+00 MHZ
+                                    WAVELENGTH= 8.4451E+01 METERS
+
+
+
+                                  - - - ANTENNA ENVIRONMENT - - -
+
+
+ GMPINO: Unable to open file SOMMPD.NEX                              
+ Will compute Sommerfeld-ground tables
+                                        FINITE GROUND.  SOMMERFELD SOLUTION
+                                        RELATIVE DIELECTRIC CONST.= 17.000
+                                        CONDUCTIVITY= 7.000E-03 MHOS/METER
+                                        COMPLEX DIELECTRIC CONSTANT= 1.70000E+01-3.54456E+01
+
+
+
+                               - - - STRUCTURE IMPEDANCE LOADING - - -
+
+                                   THIS STRUCTURE IS NOT LOADED
+ALLOCATE CM:         220900
+
+
+
+                                - - - MATRIX TIMING - - -
+
+                        FILL=    0.469 SEC.,  FACTOR=    0.016 SEC.
+
+
+
+                                          - - - ANTENNA INPUT PARAMETERS - - -
+
+   TAG   SEG.    VOLTAGE (VOLTS)         CURRENT (AMPS)         IMPEDANCE (OHMS)        ADMITTANCE (MHOS)      POWER
+   NO.   NO.    REAL        IMAG.       REAL        IMAG.       REAL        IMAG.       REAL        IMAG.     (WATTS)
+   1   133 1  1.0000E+00  0.0000E+00  1.1473E-02  2.2308E-04  8.7126E+01 -1.6940E+00  1.1473E-02  2.2308E-04  5.7367E-03
+   2   333 1  1.0000E+00  0.0000E+00  6.1607E-05  3.5984E-04  4.6223E+02 -2.6999E+03  6.1607E-05  3.5984E-04  3.0803E-05
+   3   434 1  1.0000E+00  0.0000E+00  8.6694E-06  2.3475E-04  1.5710E+02 -4.2540E+03  8.6694E-06  2.3475E-04  4.3347E-06
+
+
+
+                                        - - - POWER BUDGET - - -
+
+                                           INPUT POWER   = 5.7718E-03 WATTS
+                                           RADIATED POWER= 5.7718E-03 WATTS
+                                           WIRE LOSS     = 0.0000E+00 WATTS
+                                           EFFICIENCY    = 100.00 PERCENT
+
+
+
+
+ ***** INPUT LINE  8  FR   0    1    0    0  7.05000E+00  0.00000E+00  0.00000E+00  0.00000E+00  0.00000E+00  0.00000E+00
+ ***** INPUT LINE  9  XQ   0    0    0    0  0.00000E+00  0.00000E+00  0.00000E+00  0.00000E+00  0.00000E+00  0.00000E+00
+
+
+
+
+                                 - - - - - - FREQUENCY - - - - - -
+
+                                    FREQUENCY= 7.0500E+00 MHZ
+                                    WAVELENGTH= 4.2525E+01 METERS
+
+
+
+                                  - - - ANTENNA ENVIRONMENT - - -
+
+
+Sommerfeld integral tables written in previous run:
+Potentials: 11 12 13 14 15 21 23 31 33
+E and H:
+
+ GMPINO: Unable to open file SOMMPD1.NEX                             
+ Will compute Sommerfeld-ground tables
+                                        FINITE GROUND.  SOMMERFELD SOLUTION
+                                        RELATIVE DIELECTRIC CONST.= 17.000
+                                        CONDUCTIVITY= 7.000E-03 MHOS/METER
+                                        COMPLEX DIELECTRIC CONSTANT= 1.70000E+01-1.78485E+01
+
+
+
+                               - - - STRUCTURE IMPEDANCE LOADING - - -
+
+                                   THIS STRUCTURE IS NOT LOADED
+
+
+
+                                - - - MATRIX TIMING - - -
+
+                        FILL=    0.453 SEC.,  FACTOR=    0.000 SEC.
+
+
+
+                                          - - - ANTENNA INPUT PARAMETERS - - -
+
+   TAG   SEG.    VOLTAGE (VOLTS)         CURRENT (AMPS)         IMPEDANCE (OHMS)        ADMITTANCE (MHOS)      POWER
+   NO.   NO.    REAL        IMAG.       REAL        IMAG.       REAL        IMAG.       REAL        IMAG.     (WATTS)
+   1   133 1  1.0000E+00  0.0000E+00 -1.1753E-02  1.7627E-03 -8.3216E+01 -1.2481E+01 -1.1753E-02  1.7627E-03 -5.8763E-03
+   2   333 1  1.0000E+00  0.0000E+00  2.7451E-02 -7.8925E-04  3.6399E+01  1.0465E+00  2.7451E-02 -7.8925E-04  1.3725E-02
+   3   434 1  1.0000E+00  0.0000E+00 -1.7538E-05  4.1991E-04 -9.9293E+01 -2.3773E+03 -1.7538E-05  4.1991E-04 -8.7690E-06
+
+
+
+                                        - - - POWER BUDGET - - -
+
+                                           INPUT POWER   = 7.8404E-03 WATTS
+                                           RADIATED POWER= 7.8404E-03 WATTS
+                                           WIRE LOSS     = 0.0000E+00 WATTS
+                                           EFFICIENCY    = 100.00 PERCENT
+
+
+
+
+ ***** INPUT LINE 10  FR   0    1    0    0  1.40500E+01  0.00000E+00  0.00000E+00  0.00000E+00  0.00000E+00  0.00000E+00
+ ***** INPUT LINE 11  XQ   0    0    0    0  0.00000E+00  0.00000E+00  0.00000E+00  0.00000E+00  0.00000E+00  0.00000E+00
+
+
+
+
+                                 - - - - - - FREQUENCY - - - - - -
+
+                                    FREQUENCY= 1.4050E+01 MHZ
+                                    WAVELENGTH= 2.1338E+01 METERS
+
+
+
+                                  - - - ANTENNA ENVIRONMENT - - -
+
+
+Sommerfeld integral tables written in previous run:
+Potentials: 11 12 13 14 15 21 23 31 33
+E and H:
+
+ GMPINO: Unable to open file SOMMPD2.NEX                             
+ Will compute Sommerfeld-ground tables
+                                        FINITE GROUND.  SOMMERFELD SOLUTION
+                                        RELATIVE DIELECTRIC CONST.= 17.000
+                                        CONDUCTIVITY= 7.000E-03 MHOS/METER
+                                        COMPLEX DIELECTRIC CONSTANT= 1.70000E+01-8.95602E+00
+
+
+
+                               - - - STRUCTURE IMPEDANCE LOADING - - -
+
+                                   THIS STRUCTURE IS NOT LOADED
+
+
+
+                                - - - MATRIX TIMING - - -
+
+                        FILL=    0.516 SEC.,  FACTOR=    0.000 SEC.
+
+
+
+                                          - - - ANTENNA INPUT PARAMETERS - - -
+
+   TAG   SEG.    VOLTAGE (VOLTS)         CURRENT (AMPS)         IMPEDANCE (OHMS)        ADMITTANCE (MHOS)      POWER
+   NO.   NO.    REAL        IMAG.       REAL        IMAG.       REAL        IMAG.       REAL        IMAG.     (WATTS)
+   1   133 1  1.0000E+00  0.0000E+00 -5.3368E-03  1.6487E-03 -1.7105E+02 -5.2845E+01 -5.3368E-03  1.6487E-03 -2.6684E-03
+   2   333 1  1.0000E+00  0.0000E+00 -9.2189E-03  2.1366E-03 -1.0294E+02 -2.3859E+01 -9.2189E-03  2.1366E-03 -4.6094E-03
+   3   434 1  1.0000E+00  0.0000E+00  2.9305E-02 -2.6980E-03  3.3837E+01  3.1153E+00  2.9305E-02 -2.6980E-03  1.4652E-02
+
+
+
+                                        - - - POWER BUDGET - - -
+
+                                           INPUT POWER   = 7.3747E-03 WATTS
+                                           RADIATED POWER= 7.3747E-03 WATTS
+                                           WIRE LOSS     = 0.0000E+00 WATTS
+                                           EFFICIENCY    = 100.00 PERCENT
+
+
+
+
+ ***** INPUT LINE 12  EN   0    0    0    0  0.00000E+00  0.00000E+00  0.00000E+00  0.00000E+00  0.00000E+00  0.00000E+00
+
+Sommerfeld integral tables written in previous run:
+Potentials: 11 12 13 14 15
+E and H:
+
+ RUN TIME =     1.453
