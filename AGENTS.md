@@ -26,6 +26,12 @@ The project uses a toolkit approach. Investigators choose their numerical method
 
 Consult the [Antenna Modeling Default Assumptions](docs/Antenna-Modeling-Default-Assumptions.md) before starting a new antenna investigation. Investigation-specific requirements take precedence over project defaults. Record the assumptions actually used and any deviations from the defaults.
 
+## Deployment Sites
+
+The `deployment-sites/` directory contains descriptions of physical locations and infrastructure available for antenna deployment. Keep site descriptions independent of particular antenna designs.
+
+When an investigation specifies a deployment site, consult its documentation and apply the relevant information and physical constraints. Site-specific information takes precedence over general project defaults where applicable. Treat an investigation as site-specific only when it identifies a deployment site.
+
 ## Conducting Investigations
 
 - Preserve enough context to resume the work in a future session without relying on conversation history.
