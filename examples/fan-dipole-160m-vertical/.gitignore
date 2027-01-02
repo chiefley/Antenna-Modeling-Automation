@@ -1,0 +1,4 @@
+# NEC-5 generated ground tables and ancillary input files.
+results/**/SOMMPD*.NEX
+results/**/filenames.txt
+results/probe-*/
